@@ -1,0 +1,10 @@
+# auto generated tet_scen
+all
+	"Starting Full Test Suite"
+	/./utc/utc_openal_soft_state_func
+	/./utc/utc_openal_soft_context_func
+	/./utc/utc_openal_soft_listener_func
+	/./utc/utc_openal_soft_buffer_func
+	/./utc/utc_openal_soft_source_func
+	"Completed Full Test Suite"
+# EOF

@@ -1,0 +1,27 @@
+freealut (1.1.0-0slp4) unstable; urgency=low
+
+  * Update for git repository change
+  * Git: 165.213.180.234:/git/slp/pkgs/freealut
+  * Tag: freealut_1.1.0-0slp4
+
+ -- Seungbae Shin <seungbae.shin@samsung.com>  Fri, 12 Nov 2010 17:52:07 +0900
+
+freealut (1.1.0-0slp3) unstable; urgency=low
+
+  * Change maintainer
+  * Git: 165.213.180.234:/git/slp2.0/slp2.0-pkgs/freealut-1.1.0
+  * Tag: freealut_1.1.0-0slp3
+
+ -- Seungbae Shin <seungbae.shin@samsung.com>  Thu, 08 Jul 2010 15:01:22 +0900
+
+freealut (1.1.0-0slp2) unstable; urgency=low
+
+  * Change package naming rule
+
+ -- Seungbae Shin <seungbae.shin@samsung.com>  Thu, 25 Mar 2010 14:33:23 +0900
+
+freealut (1.1.0-0) unstable; urgency=low
+
+  * Initial Release.
+
+ -- KwangHui Cho <kwanghui.cho@samsung.com>  Wed, 16 Dec 2009 15:25:07 +0900

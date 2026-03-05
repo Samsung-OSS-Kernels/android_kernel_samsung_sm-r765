@@ -1,0 +1,14 @@
+* Tue Mar 22 2016 DoHyung Kim <dohyung2.kim@samsung.com> - None 
+- PROJECT: external/nspr
+- COMMIT_ID: 34b027e627e33088cc94cdfebbc1091078295e42
+- BRANCH: prod/hive/stem
+- PATCHSET_REVISION: 34b027e627e33088cc94cdfebbc1091078295e42
+- CHANGE_OWNER: \"DoHyung Kim\" <dohyung2.kim@samsung.com>
+- PATCHSET_UPLOADER: \"DoHyung Kim\" <dohyung2.kim@samsung.com>
+- CHANGE_URL: http://slp-info.sec.samsung.net/gerrit/2839440
+- PATCHSET_REVISION: 34b027e627e33088cc94cdfebbc1091078295e42
+- TAGGER: Dohyung Kim <dohyung2.kim@samsung.com>
+- Gerrit patchset approval info:
+- Newton Lee <newton.lee@samsung.com> Code-Review : 2
+- Tizen PL <tizenpl@samsung.com> Verified : 1
+- CHANGE_SUBJECT: Import 4.12(from opensuse)

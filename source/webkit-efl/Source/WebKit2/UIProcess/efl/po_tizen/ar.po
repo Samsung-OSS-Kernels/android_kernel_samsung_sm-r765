@@ -1,0 +1,255 @@
+msgid "IDS_BR_POP_CONNECT_Q"
+msgstr "توصيل؟"
+
+msgid "IDS_BR_POP_DATA_ROAMING_IS_DISABLED_ENABLE_DATA_ROAMING_AND_TRY_AGAIN"
+msgstr "تم إلغاء تفعيل تجوال البيانات. قم بتفعيل بيانات التجوال، ثم أعد المحاولة."
+
+msgid "IDS_BR_SK_YES"
+msgstr "نعم"
+
+msgid "IDS_BR_SK_NO"
+msgstr "لا"
+
+msgid "IDS_BR_POP_STARTING_DOWNLOAD_ING"
+msgstr "جاري بدء التنزيل..."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_USE_YOUR_CAMERA"
+msgstr "يوجد طلب من %1$s (%2$s) للحصول على إذن من أجل استخدام الكاميرا"
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_STORE_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "يوجد طلب من ‎%1$s (%2$s)‎ للحصول على إذن من أجل تخزين بيانات على جهازك للاستخدام عند عدم الاتصال بالإنترنت"
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_SHOW_NOTIFICATIONS"
+msgstr "يوجد طلب من %1$s (%2$s) للحصول على إذن من أجل عرض الإخطارات"
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_ACCESS_YOUR_LOCATION"
+msgstr "يوجد طلب من %1$s (%2$s) للحصول على إذن من أجل الوصول إلى موقعك"
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_ATTEMPTING_TO_STORE_A_LARGE_AMOUNT_OF_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "توجد محاولة من %1$s (%2$s) لتخزين كمية كبيرة من البيانات على جهازك للاستخدام عند عدم الاتصال بالإنترنت"
+
+msgid "IDS_BR_OPT_ALLOW"
+msgstr "السماح"
+
+msgid "IDS_BR_BODY_SECURITY_CERTIFICATE_PROBLEM_MSG"
+msgstr "توجد مشاكل في شهادة الأمان الخاصة بهذا الموقع."
+
+msgid "IDS_BR_BODY_REMEMBER_PREFERENCE"
+msgstr "تذكر الأفضلية."
+
+msgid "IDS_BR_BODY_DESTINATIONS_AUTHENTICATION_REQUIRED"
+msgstr "مطلوب التوثيق."
+
+msgid "IDS_BR_OPT_RELOAD"
+msgstr "إعادة التحميل"
+
+msgid "IDS_BR_OPT_DRAG_AND_DROP"
+msgstr "سحب وإسقاط"
+
+msgid "IDS_WEBVIEW_OPT_UNMUTE"
+msgstr "إلغاء كتم الصوت"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IN_NEW_WINDOW_ABB"
+msgstr "فتح في نافذة جديدة"
+
+msgid "IDS_WEBVIEW_OPT_CUT_ABB"
+msgstr "قص"
+
+msgid "IDS_WEBVIEW_OPT_CLIPBOARD"
+msgstr "الحافظة"
+
+msgid "IDS_WEBVIEW_OPT_COPY_IMAGE"
+msgstr "نسخ الصورة"
+
+msgid "IDS_WEBVIEW_OPT_SELECTION_MODE_ABB"
+msgstr "وضع التحديد"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_WORD"
+msgstr "تحديد كلمة"
+
+msgid "IDS_WEBVIEW_BODY_CHECK_WEB_PAGE_URL"
+msgstr "تحقق من عنوان URL لصفحة الويب"
+
+msgid "IDS_WEBVIEW_BODY_ERROR_PAGE"
+msgstr "خطأ في الصفحة"
+
+msgid "IDS_WEBVIEW_BODY_FAILED_TO_LOAD_FRAMES"
+msgstr "فشل تحميل إطارات."
+
+msgid "IDS_WEBVIEW_BODY_NETWORK_CONNECTION_NOT_ESTABLISHED_NORMALLY"
+msgstr "لم يتم إنشاء اتصال الشبكة بطريقة عادية."
+
+msgid "IDS_WEBVIEW_BODY_RELOAD_WEB_PAGE_LATER"
+msgstr "إعادة تحميل صفحة الويب لاحقا"
+
+msgid "IDS_WEBVIEW_BODY_THE_MOST_LIKELY_CAUSE_IS_GIVEN_BELOW"
+msgstr "السبب الأرجح موضح أدناه."
+
+msgid "IDS_WEBVIEW_BODY_UNABLE_TO_RETRIEVE_WEB_PAGE_HWEB_PAGE_MIGHT_BE_TEMPORARILY_DOWN_OR_HAVE_MOVED_TO_NEW_URL"
+msgstr "يتعذر استرداد صفحة الويب. (ربما يوجد عطل مؤقت بصفحة الويب أو تم نقلها إلى عنوان URL جديد.)"
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_NOT_AVAILABLE"
+msgstr "ليست صفحة الويب‬ متاحة."
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_TEMPORARILY_NOT_AVAILABLE"
+msgstr "ليست صفحة الويب متاحة مؤقتا."
+
+msgid "IDS_WEBVIEW_BODY_WHILE_RETRIEVING_WEB_PAGE_PS_FOLLOWING_ERROR_OCCURRED"
+msgstr "حدث الخطأ التالي أثناء استرداد صفحة الويب %s."
+
+msgid "IDS_BR_BODY_SAVE_LINK"
+msgstr "حفظ الرابط"
+
+msgid "IDS_WEBVIEW_OPT_COPY_TO_CLIPBOARD"
+msgstr "نسخ إلى الحافظة"
+
+msgid "IDS_WEBVIEW_OPT_COPY_VIDEO_URL_ABB"
+msgstr "نسخ URL للفيديو"
+
+msgid "IDS_WEBVIEW_OPT_ENABLE_DISABLE_REPEAT_MEDIA_ABB"
+msgstr "تفعيل/إلغاء تفعيل تكرار الوسائط"
+
+msgid "IDS_WEBVIEW_OPT_FULL_VIEW_ABB"
+msgstr "عرض كامل"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_VIDEO_IN_NEW_WINDOW_ABB"
+msgstr "فتح الفيديو في نافذة جديدة"
+
+msgid "IDS_WEBVIEW_OPT_SHOW_HIDE_MEDIA_CONTROLS_ABB"
+msgstr "عرض/إخفاء عناصر تحكم بالوسائط"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_AN_EMAIL_ADDRESS"
+msgstr "أدخل عنوان بريد إلكتروني"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_LIST_OF_EMAIL_ADDRESSES_SEPARATED_BY_COMMAS"
+msgstr "أدخل قائمة عناوين بريد إلكتروني، مفصولا بينها بفاصلة‬"
+
+msgid "IDS_WEBVIEW_BODY_YOU_CAN_SEARCH_THIS_INDEX_ENTER_KEYWORDS_C"
+msgstr "يمكنك البحث عن هذا المؤشر. أدخل الكلمات الأساسية‬:"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_FILE"
+msgstr "تحميل الملف"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_MULTIPLE_FILES"
+msgstr "تحميل ملفات متعددة"
+
+msgid "IDS_WEBVIEW_OPT_COPY_AUDIO_URL_ABB"
+msgstr "نسخ عنوان URL صوتي"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IMAGE_IN_NEW_TAB_ABB"
+msgstr "فتح صورة في علامة تبويب جديدة"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_LINK_IN_NEW_TAB_ABB"
+msgstr "فتح رابط في علامة تبويب جديدة"
+
+msgid "IDS_WEBVIEW_OPT_PLAY_AUDIO_IN_NEW_TAB_ABB"
+msgstr "تشغيل صوت في علامة تبويب جديدة"
+
+msgid "IDS_WEBVIEW_OPT_SAVE_IMAGE_ABB"
+msgstr "حفظ الصورة"
+
+msgid "IDS_WEBVIEW_OPT_SEARCH_THE_INTERNET_ABB"
+msgstr "بحث في الإنترنت"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_URL"
+msgstr "إدخال عنوان URL"
+
+msgid "IDS_WEBVIEW_BODY_FIELD_CANNOT_BE_BLANK"
+msgstr "لا يمكن أن يكون الحقل فارغا."
+
+msgid "IDS_WEBVIEW_BODY_INVALID_FORMAT_ENTERED"
+msgstr "تم إدخال تنسيق غير صالح."
+
+msgid "IDS_WEBVIEW_BODY_INVALID_VALUE_ENTERED"
+msgstr "تم إدخال قيمة غير صالحة."
+
+msgid "IDS_WEBVIEW_BODY_NO_FILES_HAVE_BEEN_SELECTED"
+msgstr "لم يتم تحديد أي ملفات"
+
+msgid "IDS_WEBVIEW_BODY_PLUG_IN_MISSING"
+msgstr "المكون الإضافي مفقود"
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_AT_LEAST_PD"
+msgstr "يجب أن تكون القيمة %d على الأقل"
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_NO_HIGHER_THAN_PD"
+msgstr "يجب ألا تزيد القيمة عن %d"
+
+msgid "IDS_WEBVIEW_BUTTON_SUBMIT"
+msgstr "إرسال"
+
+msgid "IDS_WEBVIEW_OPT_COPY_LINK_URL_ABB"
+msgstr "نسخ عنوان URL للرابط"
+
+msgid "IDS_WEBVIEW_OPT_PLAY"
+msgstr "تشغيل"
+
+msgid "IDS_WEBVIEW_OPT_TRANSLATE_ABB"
+msgstr "ترجمة"
+
+msgid "IDS_BR_SK_OK"
+msgstr "موافق"
+
+msgid "IDS_BR_SK_CANCEL"
+msgstr "إلغاء"
+
+msgid "IDS_BR_BODY_PASSWORD"
+msgstr "كلمة المرور"
+
+msgid "IDS_BR_BODY_LOGIN"
+msgstr "تسجيل الدخول"
+
+msgid "IDS_BR_BODY_LOADING_ING"
+msgstr "جارٍ التحميل..."
+
+msgid "IDS_BR_BODY_AUTHUSERNAME"
+msgstr "اسم المستخدم"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ABB"
+msgstr "اختيار"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ALL_ABB"
+msgstr "تحديد الكل"
+
+msgid "IDS_WEBVIEW_OPT_COPY"
+msgstr "نسخ"
+
+msgid "IDS_WEBVIEW_OPT_PASTE"
+msgstr "لصق"
+
+msgid "IDS_WEBVIEW_BUTTON_DONE"
+msgstr "تم"
+
+msgid "IDS_WEBVIEW_BODY_COPIED_TO_CLIPBOARD"
+msgstr "تم النسخ إلى الحافظة."
+
+msgid "IDS_WEBVIEW_BODY_DETAILS"
+msgstr "التفاصيل"
+
+msgid "IDS_WEBVIEW_BUTTON_RESET"
+msgstr "إرجاع"
+
+msgid "IDS_WEBVIEW_OPT_MUTE"
+msgstr "كتم"
+
+msgid "IDS_WEBVIEW_OPT_PAUSE"
+msgstr "إيقاف مؤقت"
+
+msgid "IDS_BR_POP_ERRORRETRY"
+msgstr "فشل. حاول ثانية؟"
+
+msgid "IDS_BR_POP_WI_FI_CONNECTION_REQUIRED_CONNECT_TO_WI_FI_NETWORK_AND_TRY_AGAIN"
+msgstr "‏‫يلزم توفر اتصال Wi-Fi‬. اتصل بشبكة Wi-Fi وحاول مرة أخرى."
+
+msgid "IDS_WEBVIEW_HEADER_SET_DATE"
+msgstr "اختر التاريخ"
+
+msgid "IDS_WEBVIEW_BUTTON_SET_ABB2"
+msgstr "ضبط"
+
+msgid "IDS_WEBVIEW_HEADER_SET_TIME"
+msgstr "اختر الوقت"
+
+msgid "IDS_BR_OPT_SAVEWEBPAGE"
+msgstr "صفحة الويب"
+

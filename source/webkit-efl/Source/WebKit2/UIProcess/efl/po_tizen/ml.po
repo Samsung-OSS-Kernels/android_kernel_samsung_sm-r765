@@ -1,0 +1,255 @@
+msgid "IDS_BR_POP_CONNECT_Q"
+msgstr "കണക്‌ടുചെയ്യണോ?"
+
+msgid "IDS_BR_POP_DATA_ROAMING_IS_DISABLED_ENABLE_DATA_ROAMING_AND_TRY_AGAIN"
+msgstr "ഡാറ്റ റോമിംഗ് അപ്രാപ്തമാക്കി. ഡാറ്റ റോമിംഗ് പ്രാപ്തമാക്കി വീണ്ടും ശ്രമിക്കുക."
+
+msgid "IDS_BR_SK_YES"
+msgstr "അതെ"
+
+msgid "IDS_BR_SK_NO"
+msgstr "ഇല്ല"
+
+msgid "IDS_BR_POP_STARTING_DOWNLOAD_ING"
+msgstr "ഡൗണ്‍ലോഡ് ആരംഭിക്കുന്നു..."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_USE_YOUR_CAMERA"
+msgstr "നിങ്ങളുടെ ക്യാമറ ആക്സസ്സ് ചെയ്യുന്നതിനുള്ള അനുമതി %1$s (%2$s) അഭ്യര്‍ത്ഥിക്കുന്നു."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_STORE_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "ഓഫ്‌ലൈന്‍ ഉപയോഗത്തിനായി നിങ്ങളുടെ ഉപകരണത്തില്‍ ഡാറ്റ സംഭരിക്കുന്നതിനുള്ള അനുമതി %1$s (%2$s) അഭ്യര്‍ത്ഥിക്കുന്നു."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_SHOW_NOTIFICATIONS"
+msgstr "അറിയിപ്പുകള്‍ കാണിക്കുന്നതിനുള്ള അനുമതി %1$s (%2$s) അഭ്യര്‍ത്ഥിക്കുന്നു."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_ACCESS_YOUR_LOCATION"
+msgstr "നിങ്ങളുടെ ലൊക്കേഷന്‍ ആക്സസ്സ് ചെയ്യുന്നതിനുള്ള അനുമതി %1$s (%2$s) അഭ്യര്‍ത്ഥിക്കുന്നു."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_ATTEMPTING_TO_STORE_A_LARGE_AMOUNT_OF_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "ഓഫ്‌ലൈന്‍ ഉപയോഗത്തിനായി വലിയ തോതിലുള്ള ഡാറ്റ നിങ്ങളുടെ ഉപകരണത്തില്‍ സംഭരിക്കുന്നതിനായി %1$s (%2$s) ശ്രമിക്കുന്നു."
+
+msgid "IDS_BR_OPT_ALLOW"
+msgstr "അനുവദിക്കൂ"
+
+msgid "IDS_BR_BODY_SECURITY_CERTIFICATE_PROBLEM_MSG"
+msgstr "ഈ സൈറ്റിനായുള്ള സുരക്ഷാ സര്‍ട്ടിഫിക്കറ്റില്‍ പ്രശ്നങ്ങളുണ്ട്."
+
+msgid "IDS_BR_BODY_REMEMBER_PREFERENCE"
+msgstr "മുന്‍ഗണന ഓര്‍ക്കുക."
+
+msgid "IDS_BR_BODY_DESTINATIONS_AUTHENTICATION_REQUIRED"
+msgstr "ആധാരീകരിക്കല്‍ ആവശ്യമാണ്."
+
+msgid "IDS_BR_OPT_RELOAD"
+msgstr "വീണ്ടും ലോഡ് ചെയ്യുക"
+
+msgid "IDS_BR_OPT_DRAG_AND_DROP"
+msgstr "ഇഴച്ചിടുക"
+
+msgid "IDS_WEBVIEW_OPT_UNMUTE"
+msgstr "ശബ്ദമുള്ളതാക്കുക"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IN_NEW_WINDOW_ABB"
+msgstr "പുതിയ വിന്‍ഡോയില്‍ തുറക്കുക"
+
+msgid "IDS_WEBVIEW_OPT_CUT_ABB"
+msgstr "മുറിക്കുക"
+
+msgid "IDS_WEBVIEW_OPT_CLIPBOARD"
+msgstr "ക്ലിപ്ബോര്‍ഡ്"
+
+msgid "IDS_WEBVIEW_OPT_COPY_IMAGE"
+msgstr "ഇമേജ് പകര്‍ത്തുക"
+
+msgid "IDS_WEBVIEW_OPT_SELECTION_MODE_ABB"
+msgstr "തിരഞ്ഞെടുക്കല്‍ മോഡ്"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_WORD"
+msgstr "പദം തിരഞ്ഞെടുക്കുക"
+
+msgid "IDS_WEBVIEW_BODY_CHECK_WEB_PAGE_URL"
+msgstr "വെബ് പേജ് URL പരിശോധിക്കുക"
+
+msgid "IDS_WEBVIEW_BODY_ERROR_PAGE"
+msgstr "എറര്‍ പേജ്"
+
+msgid "IDS_WEBVIEW_BODY_FAILED_TO_LOAD_FRAMES"
+msgstr "പ്രെയിമുകള്‍ ലോഡ് ചെയ്യുന്നതില്‍ പരാജയപ്പെട്ടു."
+
+msgid "IDS_WEBVIEW_BODY_NETWORK_CONNECTION_NOT_ESTABLISHED_NORMALLY"
+msgstr "നെറ്റ്‌വര്‍ക്ക് കണക്ഷന്‍ സാധാരണ നിലയില്‍ സ്ഥാപിച്ചു."
+
+msgid "IDS_WEBVIEW_BODY_RELOAD_WEB_PAGE_LATER"
+msgstr "വെബ് പേജ് പിന്നീട് വീണ്ടും ലോഡ് ചെയ്യുക"
+
+msgid "IDS_WEBVIEW_BODY_THE_MOST_LIKELY_CAUSE_IS_GIVEN_BELOW"
+msgstr "ഏറ്റവും സാധ്യമായ കാരണം താഴെ കൊടുത്തിരിക്കുന്നു."
+
+msgid "IDS_WEBVIEW_BODY_UNABLE_TO_RETRIEVE_WEB_PAGE_HWEB_PAGE_MIGHT_BE_TEMPORARILY_DOWN_OR_HAVE_MOVED_TO_NEW_URL"
+msgstr "വെബ് പേജ് റിട്രീവ് ചെയ്യാനാവുന്നില്ല. (വെബ് പേജ് താല്ക്കാലികമായി ഡൗണ്‍ ആയിരിക്കാം അല്ലെങ്കില്‍ പുതിയ URL-ലേക്ക് നീക്കിയിരിക്കാം)"
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_NOT_AVAILABLE"
+msgstr "വെബ് പേജ് ലഭ്യമല്ല."
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_TEMPORARILY_NOT_AVAILABLE"
+msgstr "വെബ് പേജ് താല്ക്കാലികമായി ലഭ്യമല്ല."
+
+msgid "IDS_WEBVIEW_BODY_WHILE_RETRIEVING_WEB_PAGE_PS_FOLLOWING_ERROR_OCCURRED"
+msgstr "വെബ് പേജ് %s റിട്രീവ് ചെയ്യുമ്പോള്‍, ഇനിപ്പറയുന്ന പിശക് സംഭവിച്ചു."
+
+msgid "IDS_BR_BODY_SAVE_LINK"
+msgstr "ലിങ്ക് സേവ് ചെയ്യുക"
+
+msgid "IDS_WEBVIEW_OPT_COPY_TO_CLIPBOARD"
+msgstr "ക്ലിപ്ബോര്‍ഡിലേക്ക് പകര്‍ത്തുക"
+
+msgid "IDS_WEBVIEW_OPT_COPY_VIDEO_URL_ABB"
+msgstr "വീഡിയോ URL പകര്‍ത്തുക"
+
+msgid "IDS_WEBVIEW_OPT_ENABLE_DISABLE_REPEAT_MEDIA_ABB"
+msgstr "മീഡിയ അവര്‍ത്തിക്കുക പ്രാപ്തമാക്കുക/അപ്രാപ്തമാക്കുക"
+
+msgid "IDS_WEBVIEW_OPT_FULL_VIEW_ABB"
+msgstr "മുഴുവന്‍ കാഴ്ച"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_VIDEO_IN_NEW_WINDOW_ABB"
+msgstr "പുതിയ വിന്‍ഡോയില്‍ തുറക്കുക"
+
+msgid "IDS_WEBVIEW_OPT_SHOW_HIDE_MEDIA_CONTROLS_ABB"
+msgstr "മീഡിയാ നിയന്ത്രണങ്ങള്‍ കാണിക്കുക/മറയ്ക്കുക"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_AN_EMAIL_ADDRESS"
+msgstr "ഒരു ഈമെയില്‍ വിലാസം നല്‍കുക."
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_LIST_OF_EMAIL_ADDRESSES_SEPARATED_BY_COMMAS"
+msgstr "കോമകളാല്‍ വേര്‍ത്തിരിച്ച്, ഈമെയില്‍ അഡ്രസ്സുകളുടെ ഒരു ലിസ്റ്റ് നല്‍കുക."
+
+msgid "IDS_WEBVIEW_BODY_YOU_CAN_SEARCH_THIS_INDEX_ENTER_KEYWORDS_C"
+msgstr "നിങ്ങള്‍ക്ക് ഈ ഇന്‍ഡക്സ് പരിശോധിക്കാനാകും. കീവേഡുകള്‍ നല്‍കുക:"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_FILE"
+msgstr "ഫയല്‍ അപ്‌ലോഡ് ചെയ്യുക"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_MULTIPLE_FILES"
+msgstr "ഒന്നിലധികം ഫയലുകള്‍ അപ്‌ലോഡ് ചെയ്യുക"
+
+msgid "IDS_WEBVIEW_OPT_COPY_AUDIO_URL_ABB"
+msgstr "ഓഡിയോ URL പകര്‍ത്തുക"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IMAGE_IN_NEW_TAB_ABB"
+msgstr "പുതിയ ടാബില്‍ ഇമേജ് തുറക്കുക"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_LINK_IN_NEW_TAB_ABB"
+msgstr "പുതിയ ടാബില്‍ ലിങ്ക് തുറക്കുക"
+
+msgid "IDS_WEBVIEW_OPT_PLAY_AUDIO_IN_NEW_TAB_ABB"
+msgstr "പുതിയ ടാബില്‍ ഓഡിയോ പ്ലേ ചെയ്യുക"
+
+msgid "IDS_WEBVIEW_OPT_SAVE_IMAGE_ABB"
+msgstr "ഇമേജ് സംരക്ഷിക്കുക"
+
+msgid "IDS_WEBVIEW_OPT_SEARCH_THE_INTERNET_ABB"
+msgstr "ഇന്‍റര്‍നെറ്റ് തിരയുക"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_URL"
+msgstr "ഒരു URL നല്‍കുക."
+
+msgid "IDS_WEBVIEW_BODY_FIELD_CANNOT_BE_BLANK"
+msgstr "ഫീല്‍ഡ് ശൂന്യമായിരിക്കാന്‍ പാടില്ല."
+
+msgid "IDS_WEBVIEW_BODY_INVALID_FORMAT_ENTERED"
+msgstr "അസാധുവായ ഫോര്‍മാറ്റ് നല്‍കി."
+
+msgid "IDS_WEBVIEW_BODY_INVALID_VALUE_ENTERED"
+msgstr "അസാധുവായ മൂല്യം നല്‍കി."
+
+msgid "IDS_WEBVIEW_BODY_NO_FILES_HAVE_BEEN_SELECTED"
+msgstr "ഫയലുകളൊന്നും തിരഞ്ഞെടുത്തിട്ടില്ല."
+
+msgid "IDS_WEBVIEW_BODY_PLUG_IN_MISSING"
+msgstr "പ്ലഗ്-ഇന്‍ ഇല്ല"
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_AT_LEAST_PD"
+msgstr "മൂല്യം %d എങ്കിലുമുണ്ടായിരിക്കണം."
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_NO_HIGHER_THAN_PD"
+msgstr "മൂല്യം %d-യിലും ഉയര്‍ന്നതായിരിക്കരുത്."
+
+msgid "IDS_WEBVIEW_BUTTON_SUBMIT"
+msgstr "സമര്‍പ്പിക്കുക"
+
+msgid "IDS_WEBVIEW_OPT_COPY_LINK_URL_ABB"
+msgstr "ലിങ്ക് URL പകര്‍ത്തുക"
+
+msgid "IDS_WEBVIEW_OPT_PLAY"
+msgstr "പ്ലേചെയ്യുക"
+
+msgid "IDS_WEBVIEW_OPT_TRANSLATE_ABB"
+msgstr "വിവര്‍ത്തനം ചെയ്യുക"
+
+msgid "IDS_BR_SK_OK"
+msgstr "ശരി"
+
+msgid "IDS_BR_SK_CANCEL"
+msgstr "റദ്ദാക്കുക"
+
+msgid "IDS_BR_BODY_PASSWORD"
+msgstr "പാസ്‌വേഡ്"
+
+msgid "IDS_BR_BODY_LOGIN"
+msgstr "ലോഗിന്‍ ചെയ്യുക"
+
+msgid "IDS_BR_BODY_LOADING_ING"
+msgstr "ലോഡ്‌ ചെയ്യുന്നു..."
+
+msgid "IDS_BR_BODY_AUTHUSERNAME"
+msgstr "ഉപയോക്തൃ നാമം"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ABB"
+msgstr "തിരഞ്ഞെടുക്കുക"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ALL_ABB"
+msgstr "എല്ലാം തിരഞ്ഞെടുക്കുക"
+
+msgid "IDS_WEBVIEW_OPT_COPY"
+msgstr "പകര്‍ത്തുക"
+
+msgid "IDS_WEBVIEW_OPT_PASTE"
+msgstr "ഒട്ടിക്കുക"
+
+msgid "IDS_WEBVIEW_BUTTON_DONE"
+msgstr "ചെയ്തു"
+
+msgid "IDS_WEBVIEW_BODY_COPIED_TO_CLIPBOARD"
+msgstr "ക്ലിപ്ബോര്‍ഡിലേക്ക് പകര്‍ത്തി."
+
+msgid "IDS_WEBVIEW_BODY_DETAILS"
+msgstr "വിശദാംശങ്ങള്‍"
+
+msgid "IDS_WEBVIEW_BUTTON_RESET"
+msgstr "റീസെറ്റ്"
+
+msgid "IDS_WEBVIEW_OPT_MUTE"
+msgstr "നിശബ്ദമാക്കുക"
+
+msgid "IDS_WEBVIEW_OPT_PAUSE"
+msgstr "താല്‍ക്കാലം നിര്‍ത്തുക"
+
+msgid "IDS_BR_POP_ERRORRETRY"
+msgstr "പരാജയപ്പെട്ടു. വീണ്ടും ശ്രമിക്കണോ?"
+
+msgid "IDS_BR_POP_WI_FI_CONNECTION_REQUIRED_CONNECT_TO_WI_FI_NETWORK_AND_TRY_AGAIN"
+msgstr "Wi-Fi കണക്ഷന്‍ ആവശ്യമാണ്. Wi-Fi നെറ്റ്‌വര്‍ക്കിലേക്ക് ബന്ധിപ്പിച്ച് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "IDS_WEBVIEW_HEADER_SET_DATE"
+msgstr "തീയതി ക്രമീകരിക്കുക"
+
+msgid "IDS_WEBVIEW_BUTTON_SET_ABB2"
+msgstr "ക്രമീകരിക്കുക"
+
+msgid "IDS_WEBVIEW_HEADER_SET_TIME"
+msgstr "സമയം ക്രമീകരിക്കുക"
+
+msgid "IDS_BR_OPT_SAVEWEBPAGE"
+msgstr "വെബ് പേജ്"
+

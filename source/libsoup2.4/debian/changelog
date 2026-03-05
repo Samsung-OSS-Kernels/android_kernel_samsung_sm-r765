@@ -1,0 +1,993 @@
+libsoup2.4 (2.38.1_0.4.30) unstable; urgency=low
+
+  * [Raveendra] Fix for Prevent issues
+
+ -- Raveendra Karu <r.karu@samsung.com>  Mon, 28 Mar 2016 12:35:26 +0530
+
+libsoup2.4 (2.38.1_0.4.29) unstable; urgency=low
+
+  * [Praveen] Garbled text when accessing news article in qq.com
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Fri, 13 Sep 2013 13:17:05 +0900
+
+libsoup2.4 (2.38.1_0.4.28) unstable; urgency=low
+
+  * [Keunsoon] Delete 'facebook' from SPDY blacklist
+  * [Keunsoon] To use ./configure instead of ./autogen.sh on spec file to remove dependency for gnome-common package
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Tue, 10 Sep 2013 14:44:20 +0900
+
+libsoup2.4 (2.38.1_0.4.27) unstable; urgency=low
+
+  * [Keunsoon] Turn off all performance - RP, PC, TCP parallel SYN - feature by default.
+  * [Keunsoon] SPDY - Fix GMainContext memory leak on soup_connection_spdy.c
+  * [Praveen] Change cached entry's content type only for successful status
+  * [Keunsoon] Fix wrong macro on soup_session_async.c/got_connection()
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Wed, 04 Sep 2013 18:47:47 +0900
+
+libsoup2.4 (2.38.1_0.4.26) unstable; urgency=low
+
+  * [Raveendra] Reverting patch - Image is getting downloaded on selecting "view image"
+  * [Santosh] Added code to turn On/Off Redirection Predictor.
+  * [Keunsoon] Add more log
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Thu, 22 Aug 2013 20:38:13 +0900
+
+libsoup2.4 (2.38.1_0.4.25) unstable; urgency=low
+
+  * [Keunsoon] Add more log for G_IO_HUP and G_IO_ERR, only in case of engineer mode
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Fri, 16 Aug 2013 17:33:34 +0900
+
+libsoup2.4 (2.38.1_0.4.24) unstable; urgency=low
+
+  * [Keunsoon] Turn off preconnection if proxy exists.
+  * [Keunsoon] Add more log for G_IO_HUP and G_IO_ERR, only in case of engineer mode
+  * [Praveen] Set error when enumeration fails in parallel TCP SYN
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Wed, 14 Aug 2013 14:51:00 +0900
+
+libsoup2.4 (2.38.1_0.4.23) unstable; urgency=low
+
+  * [Keunsoon] Add facebook to SPDY blacklist temporarily
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Wed, 07 Aug 2013 15:34:44 +0900
+
+libsoup2.4 (2.38.1_0.4.22) unstable; urgency=low
+
+  * [Keunsoon] Adopt Engineer mode to distinguish user / engineer binary
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Tue, 06 Aug 2013 17:51:03 +0900
+
+libsoup2.4 (2.38.1_0.4.21) unstable; urgency=low
+
+  * [Praveen] Set error when fetching remote address fails in parallel TCP SYN
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Sat, 03 Aug 2013 15:51:56 +0900
+
+libsoup2.4 (2.38.1_0.4.20) unstable; urgency=low
+
+  * [Keunsoon] SPDY - blacklist "https://mobile.twitter.com/api/scribe" for temporary resolving 10 seconds lockup on twitter login page.
+  * [Keunsoon] Fix progress bar stuck because of changing SoupMessageQueueItem in got_connection()
+  * [Basavaraj] SPDY - Replacing of msgs_in_active from list to hash table
+  * [Keunsoon] Add on/off interface for preconnection and parallel syn
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Thu, 01 Aug 2013 22:05:47 +0900
+
+libsoup2.4 (2.38.1_0.4.19) unstable; urgency=low
+
+  * [Keunsoon] Trim log messages based on new spdy design
+  * [Basavaraj] SPDY - Implementation of callback mechanism for disconnected & read
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Wed, 31 Jul 2013 21:12:09 +0900
+
+libsoup2.4 (2.38.1_0.4.18.1) unstable; urgency=low
+
+  * [Keunsoon] Trim log message
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Thu, 25 Jul 2013 17:33:15 +0900
+
+libsoup2.4 (2.38.1_0.4.18) unstable; urgency=low
+
+  * [Keunsoon] Parallel SYN - Fix progress bar stuck if no available socket.
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Wed, 24 Jul 2013 22:53:29 +0900
+
+libsoup2.4 (2.38.1_0.4.17) unstable; urgency=low
+
+  * [Basavaraj] [SPDY] Remove twitter & facebook from black list
+  * [Basavaraj] Issue with patch, [SPDY] Handling limit of max concurrent streams for a spdy connection
+  * [Basavaraj] [SPDY] Handling limit of max concurrent streams for a spdy connection
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Thu, 18 Jul 2013 13:48:10 +0900
+
+libsoup2.4 (2.38.1_0.4.16) unstable; urgency=low
+
+  * [Keunsoon] SPDY - Clear gmail, digitalpoint.com, dropbox from spdy blacklist
+  * [Keunsoon] SPDY - Check and clear SoupConnectionSpdy.msg_in_would_block on deregister_writable_cb.
+  * [Basavaraj] [SPDY] Handling limit of window size for data frame
+  * [Keunsoon] SPDY - register writable callback to spdy_conn instead of g_signal_connect.
+  * [Raveendra] Image is getting downloaded on selecting "view image"
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Wed, 10 Jul 2013 17:36:43 +0900
+
+libsoup2.4 (2.38.1_0.4.15) unstable; urgency=low
+
+  * [Keunsoon] SPDY - Reset SoupMessage.is_spdy on soup_message_io_spdy_cleanup()
+  * [Keunsoon] SPDY - Move a point to create spdy_phys_client right after getting "version" feature.
+  * [Keunsoon] SPDY refactoring - To handle connection state on SoupConnectionSpdy instead of SoupConnection and soup-message-io-spd
+  * [Keunsoon] SPDY refactoring - soup-message-io-spdy writes its data to SoupConnectionSpdy instead of SoupSocket.
+  * [Keunsoon] SPDY refactoring - SoupConnectionSpdy attachs "readable" signal to SoupSocket.
+  * [Keunsoon] SPDY refactoring - Move io_spdy_demux() from soup-message-io.c to soup-connection-spdy.c
+  * [Praveen] Validate soup cache files on disk
+  * [Basavaraj] Fix for twitter tweet with attachment.
+  * [Praveen] Parallel SYN - Register callback for cancellable
+  * [Keunsoon] SPDY refactoring - Add readable / writable signal to SoupConnectionSpdy
+  * [Keunsoon] SPDY refactoring - Move spdy_send_settings to SoupConnectionSpdy and add SoupSocket object to it.
+  * [Keunsoon] SPDY refactoring - Remove spindly.h from SoupConnection.c and move all regarding stuffs to SoupConnectionSpdy.
+  * [Keunsoon] SPDY refactoring - Trim SoupSocket's npn related and create spindly_phys_client in SoupConnectionSpdy
+  * [Keunsoon] SPDY Refactoring - Add SoupConnectionSpdy object
+  * [Keunsoon] Prallel syn - Use one cancellable for all probe and cancel it when SoupSocketClient is canceled.
+  * [Keunsoon] Parallel syn - refactoring, no flow change except for g_object_ref(priv->connection).
+  * [Praveen] Crash in Redirection Predictor
+  * [Basavaraj] Fixing of Facebook load stuck issue in SPDY.
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Mon, 08 Jul 2013 15:20:41 +0900
+
+libsoup2.4 (2.38.1_0.4.14.1) unstable; urgency=low
+
+  * [Praveen] Validate soup cache files on disk
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Fri, 28 Jun 2013 21:13:30 +0900
+
+libsoup2.4 (2.38.1_0.4.14) unstable; urgency=low
+
+  * [Raveendra] Handling 307 redirection for POST, GET responses
+  * [Praveen] Infinite redirection handling in Redirection Predictor
+  * [Basavaraj] Issue in merged code Fixing of some memeory leak in error scenario and other cases.
+  * [Basavaraj] Fixing of some memeory leak in error scenario and other cases.
+  * [Basavaraj] Fix for memory corruption of libc crash in case of spdy write.
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Thu, 20 Jun 2013 17:11:51 +0900
+
+libsoup2.4 (2.38.1_0.4.13) unstable; urgency=low
+
+  * [Keunsoon] Add SECURE_LOG for Tizen dlog
+  * [Keunsoon] Add null check for spdy_phys_client on get_spdy_request_headers()
+  * [Keunsoon] Add io_spdy_write() instead of io_write() in case of SPDY on io_unpause_internal().
+  * [Keunsoon] Add new file for SPDY flow and move some trivial function to there; soup-message-io-spdy.c / soup-message-io-spdy-private.h
+  * [Keunsoon] Move SPDY window update flow before io_handle_sniffing() for body.
+  * [Keunsoon] Add check for io_handle_sniffing(), that is, it is canceled or not, for spdy flow.
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Tue, 11 Jun 2013 17:16:22 +0900
+
+libsoup2.4 (2.38.1_0.4.12) unstable; urgency=low
+
+  * [Keunsoon] Add google account to SPDY blacklist
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Sat, 08 Jun 2013 15:39:33 +0900
+
+libsoup2.4 (2.38.1_0.4.11) unstable; urgency=low
+
+  * [Keunsoon] Change SPDY blacklist to find keyword instead of exact string compare and add twitter to the blacklist
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Fri, 07 Jun 2013 20:26:26 +0900
+
+libsoup2.4 (2.38.1_0.4.10) unstable; urgency=low
+
+  * [Basavaraj] Fix for Browser Freeze, when WIFI is turned off
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Thu, 06 Jun 2013 21:48:56 +0900
+
+libsoup2.4 (2.38.1_0.4.9) unstable; urgency=low
+
+  * [Praveen] WebProcess crashes when many tabs are opened
+  * [Deahyun] Remove uri normalization code for query part in uri.
+  * [Keunsoon] Refactoring - separate parsing spdy header part.
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Thu, 06 Jun 2013 17:57:13 +0900
+
+libsoup2.4 (2.38.1_0.4.8) unstable; urgency=low
+
+  * [Keunsoon] Turn off TIZEN_ADAPTIVE_HTTP_TIMEOUT
+  * [Basavaraj] Implementation of current item list in SoupConnection
+  * [Basavaraj] Usage of item list which is stored in Soup connection
+  * [Raveendra] Fix crash on soup_message_header_list in case of dead link url connection
+  * [Keunsoon] Fix loading blocking because of mis-handling HTTP body in case of 3XX redirect
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Tue, 04 Jun 2013 17:26:49 +0900
+
+libsoup2.4 (2.38.1_0.4.7) unstable; urgency=low
+
+  * [Keunsoon] Modify bugs found from Prevent
+  * [Keunsoon] Just set to NULL for cur_item instead of exchanging to IDLE if conn state is NEW or CONNECTING on soup_session_unqueue_item()
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Fri, 31 May 2013 16:43:23 +0900
+
+libsoup2.4 (2.38.1_0.4.6) unstable; urgency=low
+
+  * [Keunsoon] Fix crash on soup_message_headers_get_list derived from clear_current_item/soup_connection.c
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Wed, 29 May 2013 22:35:38 +0900
+
+libsoup2.4 (2.38.1_0.4.5) unstable; urgency=low
+
+  * [Praveen] Not able to login to tizen store immediately after changing password
+  * [Keunsoon] Delete redundant log for non-spdy case
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Mon, 27 May 2013 22:34:13 +0900
+
+libsoup2.4 (2.38.1_0.4.4) unstable; urgency=low
+
+  * [Keunsoon Lee] Modify cookie checking algorithm on RP
+  * [Keunsoon Lee] Fix crash of cookie check on RP
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Sat, 25 May 2013 17:00:27 +0900
+
+libsoup2.4 (2.38.1_0.4.3) unstable; urgency=low
+
+  * [Keunsoon Lee] Add dropbox and facebook to spdy blacklist
+  * [Keunsoon Lee] Fix GLIB-WARNING and CRITICAL messages
+  * [Keunsoon Lee] Fix serializing of getting https connections
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Sat, 25 May 2013 14:37:13 +0900
+
+libsoup2.4 (2.38.1_0.4.2) unstable; urgency=low
+
+  * [Basavaraj] Fix for digitalpoint.com not loading on SPDY
+  * [Raveendra] Fixed issue : Language is changing when double click in google.com
+  * [Keunsoon Lee] Fix warnings
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Fri, 24 May 2013 15:25:18 +0900
+
+libsoup2.4 (2.38.1_0.4.1) unstable; urgency=low
+
+  * [Keunsoon Lee] Add SPDY blacklist
+  * [Keunsoon Lee] Fix crash when reload digitalpoint.com with shallow bug fix code
+  * [Praveen] Validate soup cache files on disk
+  * [Keunsoon Lee] Correct merge mistake regarding to spdy on/off
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Wed, 22 May 2013 23:32:27 +0900
+
+libsoup2.4 (2.38.1_0.4.0) unstable; urgency=low
+
+  * [Keunsoon Lee] Fix crash when file-share application is launched
+  * [Basavaraj] Error Handling for SPDY Demux type in case of error
+  * [Basavaraj] Fix for Fails to login to login.live.com
+  * [Keunsoon Lee] Set connection_state as REMOTE_DISCONNECT when SPDY GOAWAY is come
+  * [Keunsoon Lee] Add SPDY on/off feature, which is defaultly off.
+  * [Keunsoon Lee] Remove spindly.h declare from soup-socket.h to resolve application's build break
+  * [Basavaraj] www.tmz.com crash fix
+  * [Praveen] SPDY with commented MACRO
+  * [Keunsoon Lee] Add new feature, SPDY suport
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Wed, 22 May 2013 13:28:01 +0900
+
+libsoup2.4 (2.38.1_0.3.16) unstable; urgency=low
+
+  * [Keunsoon Lee] Turn off TIZEN_SOCKET_TIMEDOUT_ERROR because of side effect
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Tue, 07 May 2013 11:35:33 +0900
+
+libsoup2.4 (2.38.1_0.3.15) unstable; urgency=low
+
+  * [Raveendra Karu] Can't get out of the custom error page
+
+ -- Daehyun Yoo <daehyun81.yoo@samsung.com>  Thu, 25 Apr 2013 00:22:03 +0900
+
+libsoup2.4 (2.38.1_0.3.14) unstable; urgency=low
+
+  * [Sungman] Change the blacklist of redirection predictor from url list to host uri list.
+  * [Keunsoon] Fix crash on GSocket because of reference count mismatch
+
+ -- Daehyun Yoo <daehyun81.yoo@samsung.com>  Tue, 16 Apr 2013 23:05:06 +0900
+
+libsoup2.4 (2.38.1_0.3.13) unstable; urgency=low
+
+  * [Sungman] Add the TIZEN_DLOG macro before log print
+  * [Sungman] Make Certificate file set during first https request.
+  * [praveen.ks] huffingtonpost.com page load fail issue
+  * [Raveendra Karu] myspace.com page load fail issue
+  * [Kwangtae Ko] Fix libsoup-CRITICAL message
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Wed, 10 Apr 2013 17:53:55 +0900
+
+libsoup2.4 (2.38.1_0.3.12) unstable; urgency=low
+
+  * [Kwangtae Ko] Edit content_type for SoupRedirectionPredictor
+  * [Keunsoon Lee] Fix trivial codes for prevent
+
+ -- Kwangtae Ko <kwangtae.ko@samsung.com>  Fri, 18 Jan 2013 14:39:40 +0900
+
+libsoup2.4 (2.38.1_0.3.11) unstable; urgency=low
+
+  * [Keunsoon Lee] Fix crash when no network is availale
+
+ -- Kwangtae Ko <kwangtae.ko@samsung.com>  Tue, 08 Jan 2013 16:50:34 +0900
+
+libsoup2.4 (2.38.1_0.3.10) unstable; urgency=low
+
+  * [Basavaraj P S] Implementation of Adaptive Timeout in libsoup
+  * [Kwangtae Ko] Add fixed_redirection_history_table
+  * [Keunsoon Lee] Add new performance feature, Parallel SYN
+  * [Keunsoon Lee] Fix prevent issues
+
+ -- Kwangtae Ko <kwangtae.ko@samsung.com>  Fri, 04 Jan 2013 22:44:38 +0900
+
+libsoup2.4 (2.38.1_0.3.9) unstable; urgency=low
+
+  * [Keunsoon Lee] Fix prevent issue which can cause crash
+  * [Keunsoon Lee] Fix warning
+  * [Keunsoon Lee] Fix memory leak on checking proxy address
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Thu, 06 Dec 2012 14:31:35 +0900
+
+libsoup2.4 (2.38.1_0.3.8) unstable; urgency=low
+
+  * [Keunsoon Lee] Fix another packages' linking error because of dlog
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Fri, 16 Nov 2012 00:24:12 +0900
+
+libsoup2.4 (2.38.1_0.3.7) unstable; urgency=low
+
+  * [Keunsoon Lee] Add dlog, which is Tizen platform's log system
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Thu, 15 Nov 2012 20:01:18 +0900
+
+libsoup2.4 (2.38.1_0.3.6) unstable; urgency=low
+
+  * [Keunsoon Lee] Filter invalid proxy address on session feature setting
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Mon, 05 Nov 2012 20:28:26 +0900
+
+libsoup2.4 (2.38.1_0.3.5) unstable; urgency=low
+
+  * [Kwangtae Ko] Add License Information
+
+ -- Kwangtae Ko <kwangtae.ko@samsung.com>  Fri, 12 Oct 2012 16:50:28 +0900
+
+libsoup2.4 (2.38.1_0.3.4) unstable; urgency=low
+
+  * [Keunsoon Lee] Separate profile codes from Preconnector file
+  * [Keunsoon Lee] Unify preconnector notify function to soup_preconnector_notify() with type instead of soup_preconnector_notify
+  * [Kwangtae Ko] Add libsoup2.4.manifest
+
+ -- Kwangtae Ko <kwangtae.ko@samsung.com> Fri, 21 Sep 2012 15:51:22 +0900
+
+libsoup2.4 (2.38.1_0.3.3) unstable; urgency=low
+
+  * [Early merge] soup-cookie-jar: Add SoupCookieJar:is-persistent property
+  * [r.karu] www.live.com login failure
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Tue, 04 Sep 2012 15:08:38 +0900
+
+libsoup2.4 (2.38.1_0.3.2) unstable; urgency=low
+
+  * [Kwangtae Ko] Add black list url for header cache
+  * [Kwangtae Ko] Add condition before "g_object_unref()"
+
+ -- Kwangtae Ko <kwangtae.ko@samsung.com>  Fri, 24 Aug 2012 20:15:51 +0900
+
+libsoup2.4 (2.38.1_0.3.1) unstable; urgency=low
+
+  * [Kwangtae Ko] Remove the GHashTable for predict_chain
+
+ --  Kwangtae Ko <kwangtae.ko@samsung.com>  Thu, 16 Aug 2012 22:23:52 +0900
+
+libsoup2.4 (2.38.1_0.3.0) unstable; urgency=low
+
+  * [Keunsoon Lee] Add new feature TIZEN_PRECONNECTION
+  * [Kwangtae Ko] Add new feature TIZEN_REDIRECTION_PREDICTOR
+
+ --  Kwangtae Ko <kwangtae.ko@samsung.com> Thu, 16 Aug 2012 16:26:16 +0900
+
+libsoup2.4 (2.38.1_0.2) unstable; urgency=low
+
+  * Git : slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.38.1_0.2
+
+  * [Keunsoon Lee] Upgrade libsoup2.4 to 2.38.1 from 2.35.90 again
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Thu, 02 Aug 2012 22:10:23 +0900
+
+libsoup2.4 (2.38.1_0.1) unstable; urgency=low
+
+  * Git : slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.38.1_0.1
+
+  * [Keunsoon Lee] Upgrade libsoup2.4 to 2.38.1 from 2.35.90
+
+ -- Keunsoon Lee <keunsoon.lee@samsung.com>  Thu, 02 Aug 2012 20:44:58 +0900
+
+libsoup2.4 (2.35.90-1slp2+17) unstable; urgency=low
+
+  * Git : slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+17
+
+  * [Kwangtae Ko] Add lock of SoupSessionAsync for thread-safe
+
+ -- Kwangtae Ko <kwangtae.ko@samsung.com>  Fri, 29 Jun 2012 10:34:30 +0900
+
+libsoup2.4 (2.35.90-1slp2+16) unstable; urgency=low
+
+  * Git : slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+16
+
+  * [Kwangtae Ko] Replace SoupBuffer with SoupQueue
+  * [Keunsoon Lee] fix bug, which is to set state of preconnected SoupConnection to IDLE even if some SoupMessageQueueItem obtains it.
+  * [Keunsoon Lee] fix bug, which is not to notify url to Preconnection when Redirection Prediction is working.
+  * [Raveendra Karu] www.live.com login failure
+
+ -- Kwangtae Ko <kwangtae.ko@samsung.com>  Tue, 26 Jun 2012 14:10:20 +0900
+
+libsoup2.4 (2.35.90-1slp2+15) unstable; urgency=low
+
+  * Git : slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+15
+
+  * [Kwangtae Ko] Add black list url for the redirect prediction
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Fri, 01 Jun 2012 17:15:44 +0900
+
+libsoup2.4 (2.35.90-1slp2+14) unstable; urgency=low
+
+  * Git : slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+14
+
+  * [Keunsoon Lee] Add soup_preconnector_load/dump()
+  * [Keunsoon Lee] To determine Delegate lifetime using time based algorithm and restrict preconnection count per delegate
+  * [Kwangtae Ko] Fix cookie issue and location header field issue of redirection prediction 
+  * [Kwangtae Ko] Remove black list urls for redirect prediction
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Thu, 31 May 2012 14:07:25 +0900
+
+libsoup2.4 (2.35.90-1slp2+13) unstable; urgency=low
+
+  * Git : slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+13
+
+  * [Kwangtae Ko] Fix crash problem during the Redirect Prediction
+  * [Kwangtae Ko] Add black list urls for the redirect prediction and header cache 
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Mon, 21 May 2012 12:36:44 +0900
+
+libsoup2.4 (2.35.90-1slp2+12) unstable; urgency=low
+
+  * Git : slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+12
+
+  * [Keunsoon Lee] Add new feature: Pre-connection 
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Thu, 10 May 2012 21:58:11 +0900
+
+libsoup2.4 (2.35.90-1slp2+11) unstable; urgency=low
+
+  * Git : slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+11
+
+  * [Kwangtae Ko] Fix encoding problem of redirect prediction 
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Thu, 10 May 2012 19:04:05 +0900
+
+libsoup2.4 (2.35.90-1slp2+10) unstable; urgency=low
+
+  * Git : slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+10
+
+  * [Kwangtae Ko] remove TIZEN.h from soup-message-headers.h 
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Thu, 10 May 2012 13:18:55 +0900
+
+libsoup2.4 (2.35.90-1slp2+9) unstable; urgency=low
+
+  * Git : slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+9
+
+  * [Kwangtae Ko] Add two features: HTTP header cache, redirect prediction 
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Wed, 09 May 2012 22:46:58 +0900
+
+libsoup2.4 (2.35.90-1slp2+8) unstable; urgency=low
+
+  * Git : slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+8
+
+  * [Sungman Kim] Change the Authentication request handling method.
+  * [Kwangtae Ko] Fix the soup_cache_dump() to delete the soup.cache2 file when there is no SoupCacheEntry.
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Thu, 05 Apr 2012 21:39:34 +0900
+
+libsoup2.4 (2.35.90-1slp2+7) unstable; urgency=low
+
+  * Git : slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+7
+
+  * [Kwangtae Ko] rollback use-ssl3 patch for https://www.tizen.org
+  * [Kwangtae Ko] Modify the conditional request to be generated when only we can check its validity for http://peacekeeper.future.com
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Thu, 23 Feb 2012 20:57:11 +0900
+
+libsoup2.4 (2.35.90-1slp2+6) unstable; urgency=low
+
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+6
+
+  * [Kwangtae Ko] Fix soup_http_input_stream_read_async() to read data from leftover buffers in finished messages.
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Thu, 08 Dec 2011 15:44:39 +0900
+
+libsoup2.4 (2.35.90-1slp2+5) unstable; urgency=low
+
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+5
+
+  * [DongJae KIM] Change 'use-ssl3' param value to TRUE :: Rollback open source patch to fix paypal.com issue.
+  * [Kwangtae Ko] Add null checking code in soup_socket_is_ssl() to fix timesofindia.indiatimes.com issue.
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Wed, 12 Oct 2011 21:31:02 +0900
+
+libsoup2.4 (2.35.90-1slp2+4) unstable; urgency=low
+
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+4
+
+  * Remove SLP.h frome Makefile.am 
+  * Add samsung specific private function declarations to SLP.h
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Fri, 30 Sep 2011 10:30:09 +0900
+
+libsoup2.4 (2.35.90-1slp2+3) unstable; urgency=low
+
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+3
+
+  * ADD SLP.h in makefile.am
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Thu, 29 Sep 2011 10:00:09 +0900
+
+libsoup2.4 (2.35.90-1slp2+2) unstable; urgency=low
+
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+2
+
+  * libsoup version up 2.23.92 >> 2.25.90
+  * Samsung patchs are merged
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Wed, 28 Sep 2011 21:32:27 +0900
+
+libsoup2.4 (2.35.90-1slp2+1) unstable; urgency=low
+
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.35.90-1slp2+1
+
+  * libsoup version up 2.23.92 >> 2.25.90
+
+ -- seung hak lee  <s.hak.lee@samsung.com>  Thu, 08 Sep 2011 14:20:57 +0900
+
+libsoup2.4 (2.33.92-1slp2+12) unstable; urgency=low
+
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.33.92-1slp2+12
+
+  * DonJae KIM FIX: do not append data to existing files
+  * DonJae KIM FIX: Change soup-date-is-past checking value, using Current System Year 
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Wed, 07 Sep 2011 15:58:10 +0900
+
+libsoup2.4 (2.33.92-1slp2+11) unstable; urgency=low
+
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.33.92-1slp2+11
+
+  * Remove package dependency on libgnutlsxx27 and libgnutls-iopenssl27
+
+ -- Dongwook Lee <dwmax.lee@samsung.com>  Tue, 6 Sep 2011 16:38:30 +0900
+
+libsoup2.4 (2.33.92-1slp2+10) unstable; urgency=low
+
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.33.92-1slp2+10
+
+  * Kwangtae Ko Fix to disable limiting the number of pending connections  
+  * Kwangtae Ko Fix to play a PluginStream Video   
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Wed, 10 Aug 2011 17:59:30 +0900
+
+libsoup2.4 (2.33.92-1slp2+9) unstable; urgency=low
+
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.33.92-1slp2+9
+
+  * DongJae KIM Rollback not to accept all certificate which has unknown CA 
+  * Kwangtae Ko Fix to a crash problem when the browser is closed
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Wed, 13 Jul 2011 15:17:32 +0900
+
+libsoup2.4 (2.33.92-1slp2+8) unstable; urgency=low
+
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.33.92-1slp2+8
+ 
+  * Keunsoon Lee Fix to accept all certificate which has unknown CA
+  * Jaehun Lim Fix to the encoding probolm of data protocol 
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Mon, 13 Jun 2011 17:31:57 +0900
+
+libsoup2.4 (2.33.92-1slp2+7) unstable; urgency=low
+
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.33.92-1slp2+7 
+
+  * DongJae KIM Fix to the soup redirection when using proxy and https.
+  * Kwangtae Ko Fix to the browser touch freezing issue on http://news.mt.co.kr.
+
+ -- seung hak lee <s.hak.lee@samsung.com>  Mon, 30 May 2011 15:39:25 +0900
+
+libsoup2.4 (2.33.92-1slp2+6) unstable; urgency=low
+
+  * lucid --> unstable
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.33.92-1slp2+6 
+
+ -- Taesoo Jun <steve.jun@samsung.com>  Wed, 25 May 2011 15:39:01 +0900
+
+libsoup2.4 (2.33.92-1slp2+5) lucid; urgency=low
+
+  * patch for UTF-8 encoding patch for cachekey
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.33.92-1slp2+5 
+
+ -- Taesoo Jun <steve.jun@samsung.com>  Wed, 25 May 2011 15:20:56 +0900
+
+libsoup2.4 (2.33.92-1slp2+4) unstable; urgency=low
+
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.33.92-1slp2+4
+
+  * Kwangtae Ko Fix to a long-delay and overcharge CPU when closing...
+  * Taesoo Jun  patch for contents sniff by SLP
+
+ -- Jaehun Lim <ljaehun.lim@samsung.com>  Mon, 23 May 2011 17:30:54 +0900
+
+libsoup2.4 (2.33.92-1slp2+3) unstable; urgency=low
+
+  * patch for cache entry UTF-8 encoding in pack_entry()
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.33.92-1slp2+3
+
+ -- Taesoo Jun <steve.jun@samsung.com>  Mon, 16 May 2011 20:53:22 +0900
+
+libsoup2.4 (2.33.92-1slp2+2) unstable; urgency=low
+
+  * add gnutls and glib-networking dependency 
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.33.92-1slp2+2
+
+ -- JaeHyun Kim <jeik01.kim@samsung.com>  Mon, 25 Apr 2011 17:14:29 +0900
+
+libsoup2.4 (2.33.92-1slp2+1) unstable; urgency=low
+
+  * Upgrade to 2.33.92
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.33.92-1slp2+1
+
+ -- JaeHyun Kim <jeik01.kim@samsung.com>  Tue, 04 Jan 2011 14:27:51 +0900
+
+libsoup2.4 (2.31.6-1slp2+2) unstable; urgency=low
+
+  * Apply SEC_CERTIFICATE patch from browser part
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.31.6-1slp2+2
+
+ -- Taesoo Jun <steve.jun@samsung.com>  Tue, 04 Jan 2011 14:27:51 +0900
+
+libsoup2.4 (2.31.6-1slp2+1) unstable; urgency=low
+
+  * Roll back to version, 2.31.6
+  * Apply the ActiveSync crash patch
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.31.6-1slp2+1
+
+ -- Taesoo Jun <steve.jun@samsung.com>  Thu, 30 Dec 2010 11:21:36 +0900
+
+libsoup2.4 (2.32.2-1slp2+6) unstable; urgency=low
+
+  * Push patched files by sungwon chung
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.32.2-1slp2+6
+
+ -- Taesoo Jun <steve.jun@samsung.com>  Wed, 22 Dec 2010 17:14:22 +0900
+
+libsoup2.4 (2.32.2-1slp2+5) unstable; urgency=low
+
+  * Fix build break by certificate patch
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.32.2-1slp2+5
+
+ -- Taesoo Jun <steve.jun@samsung.com>  Thu, 16 Dec 2010 16:31:56 +0900
+
+libsoup2.4 (2.32.2-1slp2+4) unstable; urgency=low
+
+  * Push patched files
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.32.2-1slp2+4
+
+ -- Taesoo Jun <steve.jun@samsung.com>  Thu, 16 Dec 2010 11:37:18 +0900
+
+libsoup2.4 (2.32.2-1slp2+3) unstable; urgency=low
+
+  * Apply a patch about a device binding to libsoup 
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.32.2-1slp2+3
+
+ -- Taesoo Jun <steve.jun@samsung.com>  Wed, 15 Dec 2010 16:53:17 +0900
+
+libsoup2.4 (2.32.2-1slp2+2) unstable; urgency=low
+
+  * Add soup-debug.h into dev package
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.32.2-1slp2+2
+
+ -- Sungwon Chung <sw6508.chung@samsung.com>  Fri, 10 Dec 2010 21:09:39 +0900
+
+libsoup2.4 (2.32.2-1slp2+1) unstable; urgency=low
+
+  * Upgrade libsoup to 2.32.2
+  * Git : 165.213.180.234:slp/pkgs/l/libsoup2.4
+  * Tag : libsoup2.4_2.32.2-1slp2+1
+
+ -- Sungwon Chung <sw6508.chung@samsung.com>  Fri, 10 Dec 2010 15:01:52 +0900
+
+libsoup2.4 (2.30.0-9slp2+1) unstable; urgency=low
+
+  * Commit fixing dailymotion.com problem with flash applied
+  * Git : 165.213.180.234:/git/slp/pkgs/libsoup2.4
+  * Tag : libsoup2.4_2.30.0-9slp2+1
+
+ -- Lukasz Slachciak <l.slachciak@samsung.com>  Mon, 29 Nov 2010 17:24:19 +0100
+
+libsoup2.4 (2.30.0-8slp2+2) unstable; urgency=low
+
+  * Fix for crash after sign in on mobile version of twitter.com
+  * Git : 165.213.180.234:/git/slp/pkgs/libsoup2.4
+  * Tag : libsoup2.4_2.30.0-8slp2+2
+
+ -- Lukasz Slachciak <l.slachciak@samsung.com>  Tue, 09 Nov 2010 17:36:49 +0100
+
+libsoup2.4 (2.30.0-8slp2+1) unstable; urgency=low
+
+  * Fix for problems with gnutls_certificate_get_peers
+  * Git : 165.213.180.234:/git/slp/pkgs/libsoup2.4
+  * Tag : libsoup2.4_2.30.0-8slp2+1
+
+ -- Lukasz Slachciak <l.slachciak@samsung.com>  Fri, 05 Nov 2010 17:45:11 +0100
+
+libsoup2.4 (2.30.0-7slp2+3) unstable; urgency=low
+
+  * Additional gnutls session checks added for certificate handling
+  * Git : 165.213.180.234:/git/slp/pkgs/libsoup2.4
+  * Tag : libsoup2.4_2.30.0-7slp2+3
+
+ -- Lukasz Slachciak <l.slachciak@samsung.com>  Fri, 22 Oct 2010 16:55:21 +0200
+
+libsoup2.4 (2.30.0-7slp2+2) unstable; urgency=low
+
+  * Added new SoupMessage property with server certificates list
+  * Git : 165.213.180.234:/git/slp/pkgs/libsoup2.4
+  * Tag : libsoup2.4_2.30.0-7slp2+2
+
+ -- Lukasz Slachciak <l.slachciak@samsung.com>  Mon, 18 Oct 2010 11:59:34 +0200
+
+libsoup2.4 (2.30.0-7slp2+1) unstable; urgency=low
+
+  * Added new SoupMessage property with server certificates list
+  * Git : 165.213.180.234:/git/slp/pkgs/libsoup2.4  
+  * Tag : libsoup2.4_2.30.0-7slp2+1
+
+ -- Jongmin Lee <jm105.lee@samsung.com>  Mon, 18 Oct 2010 11:37:19 +0200
+
+libsoup2.4 (2.30.0-6slp2+3) unstable; urgency=low
+
+  * Add "Replaces" field in debian control file
+  * Git : 165.213.180.234:/git/slp/pkgs/libsoup2.4
+  * Tag : libsoup2.4_2.30.0-6slp2+3
+
+ -- Jongmin Lee <jm105.lee@samsung.com>  Thu, 26 Aug 2010 10:41:47 +0900
+
+libsoup2.4 (2.30.0-6slp2+2) unstable; urgency=low
+
+  * Remove "Replaces" field in debian control file
+  * Git : 165.213.180.234:/git/slp/pkgs/libsoup2.4
+  * Tag : libsoup2.4_2.30.0-6slp2+2
+
+ -- Jongmin Lee <jm105.lee@samsung.com>  Wed, 25 Aug 2010 14:37:06 +0900
+
+libsoup2.4 (2.30.0-6slp2+1) unstable; urgency=low
+
+  * fix for livejournal.com incorrect response headers
+  * Git : 165.213.180.234:/git/slp/pkgs/libsoup2.4
+  * Tag : libsoup2.4_2.30.0-6slp2+1
+
+ -- Lukasz Slachciak <l.slachciak@samsung.com>  Thu, 22 Jul 2010 10:36:13 +0200
+
+libsoup2.4 (2.30.0-5slp2+3) unstable; urgency=low
+
+  * Fix flashplayer's build break
+  * Git : 165.213.180.234:/git/slp2.0/slp2.0-pkgs/libsoup-2.4
+  * Tag : libsoup2.4_2.30.0-5slp2+3
+
+ -- Jaehyun Kim <jeik01.kim@samsung.com>  Fri, 09 Jul 2010 11:06:53 +0900
+
+libsoup2.4 (2.30.0-5slp2+2) unstable; urgency=low
+
+  * Maintainer/Uploader updated
+  * Git : 165.213.180.234:/git/slp2.0/slp2.0-pkgs/libsoup-2.4
+  * Tag : libsoup2.4_2.30.0-5slp2+2
+
+ -- Jaehyun Kim <jeik01.kim@samsung.com>  Thu, 08 Jul 2010 15:48:05 +0900
+
+libsoup2.4 (2.30.0-5slp2+1) unstable; urgency=low
+
+  * unneeded logging removed
+  * Git : 165.213.180.234:/git/slp2.0/slp2.0-pkgs/libsoup-2.4
+  * Tag : libsoup2.4_2.30.0-5slp2+1
+
+ -- Lukasz Slachciak  <l.slachciak@samsung.com>  Mon, 07 Jun 2010 10:40:49 +0200
+
+libsoup2.4 (2.30.0-4slp2+1) unstable; urgency=low
+
+  * fix for crash when connection address is invalid
+  * Git : 165.213.180.234:/git/slp2.0/slp2.0-pkgs/libsoup-2.4
+  * Tag : libsoup2.4_2.30.0-4slp2+1
+
+ -- Lukasz Slachciak  <l.slachciak@samsung.com>  Fri, 28 May 2010 17:07:07 +0200
+
+libsoup2.4 (2.30.0-3slp2+2) unstable; urgency=low
+
+  * tag description added
+  * Git : 165.213.180.234:/git/slp2.0/slp2.0-pkgs/libsoup-2.4
+  * Tag : libsoup2.4_2.30.0-3slp2+2
+
+ -- Lukasz Slachciak  <l.slachciak@samsung.com>  Mon, 24 May 2010 14:21:57 +0200
+
+libsoup2.4 (2.30.0-3slp2+1) unstable; urgency=low
+
+  * changelog updated
+
+ -- Lukasz Slachciak  <l.slachciak@samsung.com>  Mon, 24 May 2010 14:04:22 +0200
+
+libsoup2.4 (2.30.0-2slp2+4) unstable; urgency=low
+
+  * unneded files removed
+  * Git : 165.213.180.234:/git/slp2.0/slp2.0-pkgs/libsoup-2.4
+  * Tag : libsoup2.4_2.30.0-3slp2+1
+
+ -- Lukasz Slachciak  <l.slachciak@samsung.com>  Mon, 24 May 2010 13:58:54 +0200
+
+libsoup2.4 (2.30.0-2slp2+3) unstable; urgency=low
+
+  * fixing tag again. upsss
+  * Git : 165.213.180.234:/git/slp2.0/slp2.0-pkgs/libsoup-2.4
+  * Tag : libsoup2.4_2.30.0-2slp2+3
+
+ -- Lukasz Slachciak  <l.slachciak@samsung.com>  Fri, 21 May 2010 15:56:27 +0900
+
+libsoup2.4 (2.30.0-2slp2+2) unstable; urgency=low
+
+  * adding tag description
+  * Git : 165.213.180.234:/git/slp2.0/slp2.0-pkgs/libsoup-2.4
+  * Tag : 2.30.0-2slp2+2
+
+ -- Lukasz Slachciak  <l.slachciak@samsung.com>  Fri, 21 May 2010 15:40:45 +0900
+
+libsoup2.4 (2.30.0-2slp2+1) unstable; urgency=low
+
+  * just upversioning due to build problems
+
+ -- Lukasz Slachciak  <l.slachciak@samsung.com>  Fri, 21 May 2010 15:19:39 +0900
+
+libsoup2.4 (2.30.0-2slp2) unstable; urgency=low
+
+  * Fix for Samsung Proxy problem in following situations:
+    - when running wikipedia.org from tests/get
+    - when using Samsung3G and opening abc.go.com site
+    - when using CJP01 router + proxy value set and abc.go.com
+
+ -- Lukasz Slachciak  <l.slachciak@samsung.com>  Fri, 21 May 2010 14:47:58 +0900
+
+libsoup2.4 (2.30.0-1slp2) unstable; urgency=low
+
+  * libsoup upversioned to 2.30.0
+
+ -- Lukasz Slachciak  <l.slachciak@samsung.com>  Wed, 14 Apr 2010 16:29:42 +0200
+
+libsoup2.4 (2.29.5-12slp2) unstable; urgency=low
+
+  * Added PRAGMA secure_delete, when db is initialized, to clear cookie file content when cookies are deleted
+
+ -- Lukasz Slachciak  <l.slachciak@samsung.com>  Thu, 08 Apr 2010 11:53:08 +0200
+
+libsoup2.4 (2.29.5-11slp2+14) unstable; urgency=low
+
+  * Added missing dependency
+
+ -- Lukasz Slachciak  <l.slachciak@samsung.com>  Thu, 25 Mar 2010 12:36:01 +0100
+
+libsoup2.4 (2.29.5-11slp2+13) unstable; urgency=low
+
+  * Recompilation because of toolchain upgrade
+
+ -- Lukasz Slachciak  <l.slachciak@samsung.com>  Thu, 25 Mar 2010 09:42:28 +0100
+
+libsoup2.4 (2.29.5-11slp2+12) unstable; urgency=low
+
+  * added option --enable-sqllite
+
+ -- Lukasz Slachciak  <l.slachciak@samsung.com>  Wed, 24 Mar 2010 16:52:36 +0100
+
+libsoup2.4 (2.29.5-11slp2+11) unstable; urgency=low
+
+  * reversion for new package policy
+
+ -- Jaehun Lim  <ljaehun.lim@samsung.com>  Fri, 19 Mar 2010 17:26:50 +0900
+
+libsoup2.4 (2.29.5-10) unstable; urgency=low
+
+  * memory leaks and logging fixes
+
+ -- Lukasz Slachciak <l.slachciak@samsung.com>  Thu, 04 Mar 2010 14:40:54 +0100
+
+libsoup2.4 (2.29.5-9) unstable; urgency=low
+
+  * logging fixes
+
+ -- Lukasz Slachciak <l.slachciak@samsung.com>  Thu, 25 Feb 2010 16:45:08 +0100
+
+libsoup2.4 (2.29.5-8) unstable; urgency=low
+
+  * Soup initialization fix for binding property
+
+ -- Lukasz Slachciak <l.slachciak@samsung.com>  Tue, 09 Feb 2010 11:10:05 +0100
+
+libsoup2.4 (2.29.5-7) unstable; urgency=low
+
+  * Setting binding property for session and connection
+
+ -- Lukasz Slachciak <l.slachciak@samsung.com>  Wed, 03 Feb 2010 11:37:40 +0100
+
+libsoup2.4 (2.29.5-6) unstable; urgency=low
+
+  * Add a gnutle dependency
+
+ -- Gyuyoung Kim <gyuyoung.kim@samsung.com>  Thu, 28 Jan 2010 12:10:23 +0900
+
+libsoup2.4 (2.29.5-5) unstable; urgency=low
+
+  * Conflicts removed from debian/control
+
+ -- Lukasz Slachciak <l.slachciak@samsung.com>  Wed, 27 Jan 2010 11:02:11 +0100
+
+libsoup2.4 (2.29.5-4) unstable; urgency=low
+
+  * Fixed package files (conflict with 2.4-1):
+
+ -- Lukasz Slachciak <l.slachciak@samsung.com>  Wed, 27 Jan 2010 09:31:56 +0100
+
+libsoup2.4 (2.29.5-3) unstable; urgency=low
+
+  * Fixed package files
+
+ -- Lukasz Slachciak <l.slachciak@samsung.com>  Wed, 27 Jan 2010 08:20:40 +0100
+
+libsoup2.4 (2.29.5-2) unstable; urgency=low
+
+  * Fixed package files.
+
+ -- Jaroslaw Staniek <j.staniek@samsung.com>  Tue, 26 Jan 2010 16:49:59 +0100
+
+libsoup2.4 (2.29.5-1) UNRELEASED; urgency=low
+
+  * Initial release.
+
+ -- Lukasz Slachciak <l.slachciak@samsung.com>  Mon, 25 Jan 2010 15:24:00 +0100

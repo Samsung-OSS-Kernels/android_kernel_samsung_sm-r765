@@ -1,0 +1,32 @@
+From cfab540bd9933e6f0b55e5502a8b9e44c7db843a Mon Sep 17 00:00:00 2001
+From: Danny Jeongseok Seo <S.Seo@samsung.com>
+Date: Thu, 27 Nov 2014 16:51:47 +0900
+Subject: [PATCH 1/1] apply ASLR
+
+---
+ Makefile | 2 ++
+ 1 file changed, 2 insertions(+)
+
+diff --git a/Makefile b/Makefile
+index 74f3492..dbf3c24 100644
+--- a/Makefile
++++ b/Makefile
+@@ -33,6 +33,7 @@ CCOPTS = -O2
+ WFLAGS := -g -Wall -Wstrict-prototypes -Werror -Wmissing-prototypes
+ WFLAGS += -Wmissing-declarations -Wold-style-definition
+ WFLAGS += -Wno-sizeof-pointer-memaccess
++WFLAGS += -fPIE
+ 
+ CFLAGS = $(WFLAGS) $(CCOPTS) -I../include $(DEFINES)
+ YACCFLAGS = -d -t -v
+@@ -41,6 +42,7 @@ SUBDIRS=lib ip tc bridge misc netem genl man
+ 
+ LIBNETLINK=../lib/libnetlink.a ../lib/libutil.a
+ LDLIBS += $(LIBNETLINK)
++LDFLAGS += -pie
+ 
+ all: Config
+ 	@set -e; \
+-- 
+2.1.0
+

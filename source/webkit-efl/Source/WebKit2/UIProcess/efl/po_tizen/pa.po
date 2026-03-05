@@ -1,0 +1,255 @@
+msgid "IDS_BR_POP_CONNECT_Q"
+msgstr "ਕਨੈਕਟ ਕਰੀਏ?"
+
+msgid "IDS_BR_POP_DATA_ROAMING_IS_DISABLED_ENABLE_DATA_ROAMING_AND_TRY_AGAIN"
+msgstr "ਡੈਟਾ ਰੋਮਿੰਗ ਅਸਮਰੱਥ ਹੈ। ਡੈਟਾ ਰੋਮਿੰਗ ਸਮਰੱਥ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "IDS_BR_SK_YES"
+msgstr "ਹਾਂ"
+
+msgid "IDS_BR_SK_NO"
+msgstr "ਨਹੀਂ"
+
+msgid "IDS_BR_POP_STARTING_DOWNLOAD_ING"
+msgstr "ਡਾਉਨਲੋਡ ਸ਼ੁਰੂ ਹੋ ਰਿਹਾ ਹੈ..."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_USE_YOUR_CAMERA"
+msgstr "%1$s (%2$s) ਤੁਹਾਡੇ ਕੈਮਰੇ ਦਾ ਉਪਯੋਗ ਕਰਨ ਦੀ ਆਗਿਆ ਲੈਣ ਲਈ ਬੇਨਤੀ ਕਰ ਰਿਹਾ ਹੈ।"
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_STORE_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "%1$s (%2$s) ਔਫਲਾਈਨ ਉਪਯੋਗ ਵਾਸਤੇ ਤੁਹਾਡੇ ਡਿਵਾਈਸ 'ਤੇ ਡੈਟਾ ਸੰਭਾਲਣ ਦੀ ਆਗਿਆ ਲੈਣ ਲਈ ਬੇਨਤੀ ਕਰ ਰਿਹਾ ਹੈ।"
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_SHOW_NOTIFICATIONS"
+msgstr "%1$s (%2$s) ਸੂਚਨਾਵਾਂ ਦਿਖਾਉਣ ਦੀ ਆਗਿਆ ਲੈਣ ਲਈ ਬੇਨਤੀ ਕਰ ਰਿਹਾ ਹੈ।"
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_ACCESS_YOUR_LOCATION"
+msgstr "%1$s (%2$s) ਤੁਹਾਡੀ ਸਥਿਤੀ 'ਤੇ ਐਕਸੈੱਸ ਕਰਨ ਦੀ ਆਗਿਆ ਲੈਣ ਲਈ ਬੇਨਤੀ ਕਰ ਰਿਹਾ ਹੈ।"
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_ATTEMPTING_TO_STORE_A_LARGE_AMOUNT_OF_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "%1$s (%2$s) ਔਫਲਾਈਨ ਉਪਯੋਗ ਲਈ ਤੁਹਾਡੇ ਡਿਵਾਈਸ 'ਤੇ ਵੱਡੀ ਮਾਤਰਾ ਵਿੱਚ ਡੈਟਾ ਸੰਭਾਲਣ ਦਾ ਯਤਨ ਕਰ ਰਿਹਾ ਹੈ।"
+
+msgid "IDS_BR_OPT_ALLOW"
+msgstr "ਆਗਿਆ ਦਿਉ"
+
+msgid "IDS_BR_BODY_SECURITY_CERTIFICATE_PROBLEM_MSG"
+msgstr "ਇਸ ਸਾਈਟ ਦੇ ਲਈ ਸੁਰੱਖਿਆ ਪ੍ਰਮਾਣਪਤੱਰ ਵਿੱਚ ਸਮੱਸਿਆਵਾਂ ਹਨ।"
+
+msgid "IDS_BR_BODY_REMEMBER_PREFERENCE"
+msgstr "ਤਰਜੀਹ ਨੂੰ ਯਾਦ ਰੱਖੋ।"
+
+msgid "IDS_BR_BODY_DESTINATIONS_AUTHENTICATION_REQUIRED"
+msgstr "ਪ੍ਰਮਾਣੀਕਰਨ ਦੀ ਲੋੜ ਹੈ।"
+
+msgid "IDS_BR_OPT_RELOAD"
+msgstr "ਰੀਲੋਡ ਕਰੋ"
+
+msgid "IDS_BR_OPT_DRAG_AND_DROP"
+msgstr "ਡ੍ਰੈਗ ਅਤੇ ਡ੍ਰਾਪ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_OPT_UNMUTE"
+msgstr "ਅਨਮਿਊਟ"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IN_NEW_WINDOW_ABB"
+msgstr "ਨਵੀਂ ਵਿੰਡੋ ਵਿਚ ਖੋਲ੍ਹੋ"
+
+msgid "IDS_WEBVIEW_OPT_CUT_ABB"
+msgstr "ਕੱਟੋ"
+
+msgid "IDS_WEBVIEW_OPT_CLIPBOARD"
+msgstr "ਕਲਿਪਬੋਰਡ"
+
+msgid "IDS_WEBVIEW_OPT_COPY_IMAGE"
+msgstr "ਚਿੱਤਰ ਕਾਪੀ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_OPT_SELECTION_MODE_ABB"
+msgstr "ਚੋਣ ਮੋਡ"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_WORD"
+msgstr "ਸ਼ਬਦ ਚੁਣੋ"
+
+msgid "IDS_WEBVIEW_BODY_CHECK_WEB_PAGE_URL"
+msgstr "ਵੈੱਬ ਪੰਨੇ URL ਦੀ ਜਾਂਚ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_BODY_ERROR_PAGE"
+msgstr "ਤਰੁੱਟੀ ਪੰਨਾ"
+
+msgid "IDS_WEBVIEW_BODY_FAILED_TO_LOAD_FRAMES"
+msgstr "ਫ੍ਰੇਮਸ ਲੋਡ ਕਰਨ ਵਿੱਚ ਅਸਫਲ।"
+
+msgid "IDS_WEBVIEW_BODY_NETWORK_CONNECTION_NOT_ESTABLISHED_NORMALLY"
+msgstr "ਨੈੱਟਵਰਕ ਕਨੈਕਸ਼ਨ ਸਧਾਰਨ ਰੂਪ ਵਿੱਚ ਸਥਾਪਿਤ ਨਹੀਂ।"
+
+msgid "IDS_WEBVIEW_BODY_RELOAD_WEB_PAGE_LATER"
+msgstr "ਵੈੱਬ ਪੰਨਾ ਬਾਅਦ ਵਿੱਚ ਮੁੜ-ਲੋਡ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_BODY_THE_MOST_LIKELY_CAUSE_IS_GIVEN_BELOW"
+msgstr "ਜ਼ਿਆਦਾ ਸਮਰੂਪ ਕਾਰਣ ਹੇਠਾਂ ਦਿੱਤਾ ਗਿਆ ਹੈ।"
+
+msgid "IDS_WEBVIEW_BODY_UNABLE_TO_RETRIEVE_WEB_PAGE_HWEB_PAGE_MIGHT_BE_TEMPORARILY_DOWN_OR_HAVE_MOVED_TO_NEW_URL"
+msgstr "ਵੈੱਬਪੰਨਾ ਪ੍ਰਾਪਤ ਕਰਨ ਵਿੱਚ ਅਸਮਰੱਥ। (ਹੋ ਸਕਦਾ ਹੈ ਵੈੱਬਪੰਨਾ ਅਸਥਾਈ ਤੌਰ ਤੇ ਡਾਉਨ ਹੋਵੇ ਜਾਂ ਨਵੇਂ URL ਤੇ ਮੂਵ ਕੀਤਾ ਗਿਆ ਹੋਵੇ।)"
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_NOT_AVAILABLE"
+msgstr "ਵੈੱਬ ਪੇਜ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।"
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_TEMPORARILY_NOT_AVAILABLE"
+msgstr "ਵੈੱਬ ਪੇਜ ਅਸਥਾਈ ਰੂਪ ਵਿੱਚ ਉਪਲਬਧ ਨਹੀਂ।"
+
+msgid "IDS_WEBVIEW_BODY_WHILE_RETRIEVING_WEB_PAGE_PS_FOLLOWING_ERROR_OCCURRED"
+msgstr "ਵੈੱਬ ਪੰਨਾ %s ਪੁਨਰ ਪ੍ਰਾਪਤ ਕਰਦੇ ਸਮੇਂ, ਹੇਠਾਂ ਦਿੱਤੀ ਤਰੁੱਟੀ ਉਤਪੰਨ ਹੋਈ।"
+
+msgid "IDS_BR_BODY_SAVE_LINK"
+msgstr "ਲਿੰਕ ਸੁਰੱਖਿਅਤ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_OPT_COPY_TO_CLIPBOARD"
+msgstr "ਕਲਿਪਬੋਰਡ ਤੇ ਕਾਪੀ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_OPT_COPY_VIDEO_URL_ABB"
+msgstr "ਵੀਡਿਓ URL ਕਾਪੀ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_OPT_ENABLE_DISABLE_REPEAT_MEDIA_ABB"
+msgstr "ਮੀਡੀਆ ਦੋਹਰਾਉ ਸਮਰੱਥ/ਅਸਮਰੱਥ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_OPT_FULL_VIEW_ABB"
+msgstr "ਪੂਰਨ ਦ੍ਰਿਸ਼"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_VIDEO_IN_NEW_WINDOW_ABB"
+msgstr "ਨਵੀਂ ਵਿੰਡੋ ਵਿੱਚ ਖੋਲ੍ਹੋ"
+
+msgid "IDS_WEBVIEW_OPT_SHOW_HIDE_MEDIA_CONTROLS_ABB"
+msgstr "ਮੀਡੀਆ ਨਿਯੰਤ੍ਰਣ ਦਿਖਾਉ/ਲੁਕਾਉ"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_AN_EMAIL_ADDRESS"
+msgstr "ਇੱਕ ਈਮੇਲ ਪਤਾ ਦਾਖ਼ਲ ਕਰੋ।"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_LIST_OF_EMAIL_ADDRESSES_SEPARATED_BY_COMMAS"
+msgstr "ਕੌਮਿਆਂ ਨਾਲ ਵੱਖ ਕੀਤੀ ਗਈ, ਈਮੇਲ ਪਤਿਆਂ ਦੀ ਸੂਚੀ ਦਾਖਲ ਕਰੋ।"
+
+msgid "IDS_WEBVIEW_BODY_YOU_CAN_SEARCH_THIS_INDEX_ENTER_KEYWORDS_C"
+msgstr "ਤੁਸੀਂ ਇਸ ਇਨਡੈਕਸ ਨੂੰ ਲੱਭ ਸਕਦੇ ਹੋ। ਕੀਵਰਡ ਦਾਖਲ ਕਰੋ:"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_FILE"
+msgstr "ਫਾਈਲ ਅਪਲੋਡ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_MULTIPLE_FILES"
+msgstr "ਇੱਕ ਤੋਂ ਵੱਧ ਫਾਈਲਾਂ ਨੂੰ ਅਪਲੋਡ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_OPT_COPY_AUDIO_URL_ABB"
+msgstr "ਆਡੀਓ URL ਕਾਪੀ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IMAGE_IN_NEW_TAB_ABB"
+msgstr "ਚਿੱਤਰ ਨੂੰ ਨਵੇਂ ਟੈਬ ਵਿੱਚ ਖੋਲ੍ਹੋ"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_LINK_IN_NEW_TAB_ABB"
+msgstr "ਲਿੰਕ ਨੂੰ ਨਵੇਂ ਟੈਬ ਵਿੱਚ ਖੋਲ੍ਹੋ"
+
+msgid "IDS_WEBVIEW_OPT_PLAY_AUDIO_IN_NEW_TAB_ABB"
+msgstr "ਨਵੇਂ ਟੈਬ ਵਿੱਚ ਆਡੀਓ ਚਲਾਉ"
+
+msgid "IDS_WEBVIEW_OPT_SAVE_IMAGE_ABB"
+msgstr "ਚਿੱਤਰ ਸੁਰੱਖਿਅਤ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_OPT_SEARCH_THE_INTERNET_ABB"
+msgstr "ਇੰਟਰਨੈੱਟ ਤੇ ਲੱਭੋ"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_URL"
+msgstr "ਕੋਈ URL ਦਾਖਲ ਕਰੋ।"
+
+msgid "IDS_WEBVIEW_BODY_FIELD_CANNOT_BE_BLANK"
+msgstr "ਖੇਤਰ ਖਾਲ੍ਹੀ ਨਹੀਂ ਹੋ ਸਕਦਾ।"
+
+msgid "IDS_WEBVIEW_BODY_INVALID_FORMAT_ENTERED"
+msgstr "ਅਵੈਧ ਫੌਰਮੈਟ ਦਾਖਲ ਕੀਤਾ ਗਿਆ।"
+
+msgid "IDS_WEBVIEW_BODY_INVALID_VALUE_ENTERED"
+msgstr "ਅਵੈਧ ਮਾਨ ਦਾਖਲ ਕੀਤਾ ਗਿਆ।"
+
+msgid "IDS_WEBVIEW_BODY_NO_FILES_HAVE_BEEN_SELECTED"
+msgstr "ਕੋਈ ਫਾਈਲ ਚੁਣੀ ਨਹੀਂ ਗਈ ਹੈ।"
+
+msgid "IDS_WEBVIEW_BODY_PLUG_IN_MISSING"
+msgstr "ਪਲਗ-ਇਨ ਮੌਜੂਦ ਨਹੀਂ ਹੈ"
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_AT_LEAST_PD"
+msgstr "ਮਾਨ ਘੱਟ ਤੋਂ ਘੱਟ %d ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।"
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_NO_HIGHER_THAN_PD"
+msgstr "ਮਾਨ %d ਤੋਂ ਜ਼ਿਆਦਾ ਨਹੀਂ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।"
+
+msgid "IDS_WEBVIEW_BUTTON_SUBMIT"
+msgstr "ਦਰਜ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_OPT_COPY_LINK_URL_ABB"
+msgstr "ਲਿੰਕ URL ਕਾੱਪੀ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_OPT_PLAY"
+msgstr "ਚਲਾਉ"
+
+msgid "IDS_WEBVIEW_OPT_TRANSLATE_ABB"
+msgstr "ਅਨੁਵਾਦ ਕਰੋ"
+
+msgid "IDS_BR_SK_OK"
+msgstr "ਓਕੇ"
+
+msgid "IDS_BR_SK_CANCEL"
+msgstr "ਰੱਦ ਕਰੋ"
+
+msgid "IDS_BR_BODY_PASSWORD"
+msgstr "ਪਾਸਵਰਡ"
+
+msgid "IDS_BR_BODY_LOGIN"
+msgstr "ਲੌਗਇਨ"
+
+msgid "IDS_BR_BODY_LOADING_ING"
+msgstr "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ..."
+
+msgid "IDS_BR_BODY_AUTHUSERNAME"
+msgstr "ਉਪਯੋਗਕਰਤਾ ਨਾਂ"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ABB"
+msgstr "ਚੁਣੋ"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ALL_ABB"
+msgstr "ਸਭ ਚੁਣੋ"
+
+msgid "IDS_WEBVIEW_OPT_COPY"
+msgstr "ਕਾਪੀ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_OPT_PASTE"
+msgstr "ਪੇਸਟ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_BUTTON_DONE"
+msgstr "ਪੂਰਨ"
+
+msgid "IDS_WEBVIEW_BODY_COPIED_TO_CLIPBOARD"
+msgstr "ਕਲਿਪਬੋਰਡ ਤੇ ਕਾਪੀ ਹੋਇਆ।"
+
+msgid "IDS_WEBVIEW_BODY_DETAILS"
+msgstr "ਵੇਰਵੇ"
+
+msgid "IDS_WEBVIEW_BUTTON_RESET"
+msgstr "ਰੀਸੈੱਟ"
+
+msgid "IDS_WEBVIEW_OPT_MUTE"
+msgstr "ਮਿਊਟ"
+
+msgid "IDS_WEBVIEW_OPT_PAUSE"
+msgstr "ਵਿਰਾਮ"
+
+msgid "IDS_BR_POP_ERRORRETRY"
+msgstr "ਅਸਫਲ। ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰਨੀ ਹੈ?"
+
+msgid "IDS_BR_POP_WI_FI_CONNECTION_REQUIRED_CONNECT_TO_WI_FI_NETWORK_AND_TRY_AGAIN"
+msgstr "Wi-Fi ਕਨੈਕਸ਼ਨ ਲਾਜ਼ਮੀ ਹੈ। Wi-Fi ਨੈੱਟਵਰਕ ਨਾਲ ਕਨੈਕਟ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+
+msgid "IDS_WEBVIEW_HEADER_SET_DATE"
+msgstr "ਮਿਤੀ ਸੈੱਟ ਕਰੋ"
+
+msgid "IDS_WEBVIEW_BUTTON_SET_ABB2"
+msgstr "ਸੈੱਟ"
+
+msgid "IDS_WEBVIEW_HEADER_SET_TIME"
+msgstr "ਸਮਾਂ ਸੈੱਟ ਕਰੋ"
+
+msgid "IDS_BR_OPT_SAVEWEBPAGE"
+msgstr "ਵੈੱਬਪੰਨਾ"
+

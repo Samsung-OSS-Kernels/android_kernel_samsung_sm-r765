@@ -1,0 +1,255 @@
+msgid "IDS_BR_POP_CONNECT_Q"
+msgstr "இணைக்கவா?"
+
+msgid "IDS_BR_POP_DATA_ROAMING_IS_DISABLED_ENABLE_DATA_ROAMING_AND_TRY_AGAIN"
+msgstr "தரவு ரோமிங் செயல்நீக்கப்பட்டுள்ளது. தரவு ரோமிங் செயல்படுத்தி மீண்டும் முயலுக."
+
+msgid "IDS_BR_SK_YES"
+msgstr "ஆம்"
+
+msgid "IDS_BR_SK_NO"
+msgstr "இல்லை"
+
+msgid "IDS_BR_POP_STARTING_DOWNLOAD_ING"
+msgstr "பதிவிறக்கம் துவங்குகிறது..."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_USE_YOUR_CAMERA"
+msgstr "%1$s (%2$s) உங்கள் கேமராவை உபயோகிக்க அனுமதி கோருகிறது."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_STORE_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "%1$s (%2$s) ஆஃப்லைன் உபயோகத்திற்காக உங்கள் சாதனத்தில் தரவுகளைச் சேமிக்க அனுமதி கோருகிறது."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_SHOW_NOTIFICATIONS"
+msgstr "%1$s (%2$s) அறிவிக்கைகளைக் காட்டுவதற்கு அனுமதி கோருகிறது."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_ACCESS_YOUR_LOCATION"
+msgstr "%1$s (%2$s) உங்கள் இருப்பிடத்தை அணுக அனுமதி கோருகிறது."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_ATTEMPTING_TO_STORE_A_LARGE_AMOUNT_OF_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "%1$s (%2$s) ஆஃப்லைன் உபயோகத்திற்காக உங்கள் சாதனத்தில் அதிகளவு தரவுகளைச் சேமிக்க முயற்சிக்கிறது."
+
+msgid "IDS_BR_OPT_ALLOW"
+msgstr "அனுமதி"
+
+msgid "IDS_BR_BODY_SECURITY_CERTIFICATE_PROBLEM_MSG"
+msgstr "இந்த இணையதளத்திற்கான பாதுகாப்பு சான்றிதழில் சில சிக்கல்கள் உள்ளன."
+
+msgid "IDS_BR_BODY_REMEMBER_PREFERENCE"
+msgstr "முன்னுரிமையை நினைவுகொள்."
+
+msgid "IDS_BR_BODY_DESTINATIONS_AUTHENTICATION_REQUIRED"
+msgstr "அங்கீகரிப்பு தேவை."
+
+msgid "IDS_BR_OPT_RELOAD"
+msgstr "மறுவேற்றம்"
+
+msgid "IDS_BR_OPT_DRAG_AND_DROP"
+msgstr "ட்ராக் மற்றும் ட்ராப்"
+
+msgid "IDS_WEBVIEW_OPT_UNMUTE"
+msgstr "ஒலிதடு நீக்குக"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IN_NEW_WINDOW_ABB"
+msgstr "புதிய வின்டோவில் திற."
+
+msgid "IDS_WEBVIEW_OPT_CUT_ABB"
+msgstr "வெட்டு"
+
+msgid "IDS_WEBVIEW_OPT_CLIPBOARD"
+msgstr "கிளிப்போர்டு"
+
+msgid "IDS_WEBVIEW_OPT_COPY_IMAGE"
+msgstr "படிமம் நகல் செய்க"
+
+msgid "IDS_WEBVIEW_OPT_SELECTION_MODE_ABB"
+msgstr "தேர்வு முறை"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_WORD"
+msgstr "சொல்லை தேர்ந்தெடு"
+
+msgid "IDS_WEBVIEW_BODY_CHECK_WEB_PAGE_URL"
+msgstr "வலை பக்க URL சரிபார்க்கவும்"
+
+msgid "IDS_WEBVIEW_BODY_ERROR_PAGE"
+msgstr "பிழையுள்ள பக்கம்"
+
+msgid "IDS_WEBVIEW_BODY_FAILED_TO_LOAD_FRAMES"
+msgstr "ஃப்ரேம்களை ஏற்ற இயலவில்லை."
+
+msgid "IDS_WEBVIEW_BODY_NETWORK_CONNECTION_NOT_ESTABLISHED_NORMALLY"
+msgstr "இயல்பாகவே நெட்வொர்க் இணைப்பு இணைக்கப்படவில்லை."
+
+msgid "IDS_WEBVIEW_BODY_RELOAD_WEB_PAGE_LATER"
+msgstr "பின்னர் வலை பக்கத்தை லோடு செய்க"
+
+msgid "IDS_WEBVIEW_BODY_THE_MOST_LIKELY_CAUSE_IS_GIVEN_BELOW"
+msgstr "மிகவும் விரும்புகிற காரணம் கீழே கொடுக்கப்பட்டுள்ளது."
+
+msgid "IDS_WEBVIEW_BODY_UNABLE_TO_RETRIEVE_WEB_PAGE_HWEB_PAGE_MIGHT_BE_TEMPORARILY_DOWN_OR_HAVE_MOVED_TO_NEW_URL"
+msgstr "வலை பக்கத்தை சீர்செய்ய இயலவில்லை. (வலை பக்கம் தற்காலிகமாக கிடைக்காமல் இருக்கலாம் அல்லது புதிய URL-க்கு நகர்த்தப்பட்டிருக்கலாம்)"
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_NOT_AVAILABLE"
+msgstr "வலை பக்கம் கிடைக்கப் பெறவில்லை."
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_TEMPORARILY_NOT_AVAILABLE"
+msgstr "வலை பக்கம் தற்காலிகமாக கிடைக்கப் பெறவில்லை."
+
+msgid "IDS_WEBVIEW_BODY_WHILE_RETRIEVING_WEB_PAGE_PS_FOLLOWING_ERROR_OCCURRED"
+msgstr "%s வலை பக்கத்தை சீர்செய்கையில், பின்வரும் பிழை ஏற்பட்டுள்ளது."
+
+msgid "IDS_BR_BODY_SAVE_LINK"
+msgstr "இணைப்பினை சேமி."
+
+msgid "IDS_WEBVIEW_OPT_COPY_TO_CLIPBOARD"
+msgstr "கிளிப்போர்டிற்கு நகல்செய்க"
+
+msgid "IDS_WEBVIEW_OPT_COPY_VIDEO_URL_ABB"
+msgstr "நிகழ்பட URL நகல் செய்க"
+
+msgid "IDS_WEBVIEW_OPT_ENABLE_DISABLE_REPEAT_MEDIA_ABB"
+msgstr "ஊடக மீ.செய்தலை செயல்படுத்துக/முடக்குக"
+
+msgid "IDS_WEBVIEW_OPT_FULL_VIEW_ABB"
+msgstr "முழு காட்சி"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_VIDEO_IN_NEW_WINDOW_ABB"
+msgstr "நிகழ்படத்தை புதிய வின்டோவில் திறக்கவும்"
+
+msgid "IDS_WEBVIEW_OPT_SHOW_HIDE_MEDIA_CONTROLS_ABB"
+msgstr "ஊடக கட்டுப்பாடுகளைக் காட்டுக/மறைத்திடுக"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_AN_EMAIL_ADDRESS"
+msgstr "மின்னஞ்சல் முகவரியை உள்ளிடுக."
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_LIST_OF_EMAIL_ADDRESSES_SEPARATED_BY_COMMAS"
+msgstr "காற்புள்ளிகளால் பிரிக்கப்பட்ட மின்னஞ்சல் முகவரிகளின் பட்டியலை உள்ளிடுக."
+
+msgid "IDS_WEBVIEW_BODY_YOU_CAN_SEARCH_THIS_INDEX_ENTER_KEYWORDS_C"
+msgstr "இந்த அகவரிசையில் தேடியறியலாம். பிரதான சொல் உள்ளிடுக:"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_FILE"
+msgstr "கோப்பினை பதிவேற்றுக"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_MULTIPLE_FILES"
+msgstr "பல்கோப்புகளை பதிவேற்றுக"
+
+msgid "IDS_WEBVIEW_OPT_COPY_AUDIO_URL_ABB"
+msgstr "கேட்பொலி URL நகல் செய்க"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IMAGE_IN_NEW_TAB_ABB"
+msgstr "படிமத்தை புதிய டேபிள் திற."
+
+msgid "IDS_WEBVIEW_OPT_OPEN_LINK_IN_NEW_TAB_ABB"
+msgstr "தொடர்பிணைப்பை புதிய டேபிள் திற."
+
+msgid "IDS_WEBVIEW_OPT_PLAY_AUDIO_IN_NEW_TAB_ABB"
+msgstr "ஆகேட்பொலி புதிய டேப் இயக்குக"
+
+msgid "IDS_WEBVIEW_OPT_SAVE_IMAGE_ABB"
+msgstr "படிமம் சேமிக்கவும்"
+
+msgid "IDS_WEBVIEW_OPT_SEARCH_THE_INTERNET_ABB"
+msgstr "இணையதள தேடல்"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_URL"
+msgstr "URL உள்ளிடவும்."
+
+msgid "IDS_WEBVIEW_BODY_FIELD_CANNOT_BE_BLANK"
+msgstr "புலம் காலியாக இருக்கமுடியாது."
+
+msgid "IDS_WEBVIEW_BODY_INVALID_FORMAT_ENTERED"
+msgstr "செல்லுபடியாகாத வடிவம் உள்ளிடப்பட்டது."
+
+msgid "IDS_WEBVIEW_BODY_INVALID_VALUE_ENTERED"
+msgstr "தவறான மதிப்பு."
+
+msgid "IDS_WEBVIEW_BODY_NO_FILES_HAVE_BEEN_SELECTED"
+msgstr "கோப்புகள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை."
+
+msgid "IDS_WEBVIEW_BODY_PLUG_IN_MISSING"
+msgstr "ப்ளக்-இன் இல்லாதிருக்கிறது"
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_AT_LEAST_PD"
+msgstr "மதிப்பு, குறைந்தது %d என்றிருக்கவேண்டும்."
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_NO_HIGHER_THAN_PD"
+msgstr "மதிப்பு, %d-ஐ விட மேலானதாக இருக்கக்கூடாது."
+
+msgid "IDS_WEBVIEW_BUTTON_SUBMIT"
+msgstr "சமர்ப்பி"
+
+msgid "IDS_WEBVIEW_OPT_COPY_LINK_URL_ABB"
+msgstr "URL இணைப்பு நகல்."
+
+msgid "IDS_WEBVIEW_OPT_PLAY"
+msgstr "இயக்குக"
+
+msgid "IDS_WEBVIEW_OPT_TRANSLATE_ABB"
+msgstr "மொழிபெயர்ப்பு"
+
+msgid "IDS_BR_SK_OK"
+msgstr "சரி"
+
+msgid "IDS_BR_SK_CANCEL"
+msgstr "ரத்து"
+
+msgid "IDS_BR_BODY_PASSWORD"
+msgstr "கடவுச்சொல்"
+
+msgid "IDS_BR_BODY_LOGIN"
+msgstr "உள்நுழை"
+
+msgid "IDS_BR_BODY_LOADING_ING"
+msgstr "லோடிங்..."
+
+msgid "IDS_BR_BODY_AUTHUSERNAME"
+msgstr "பயனர் பெயர்"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ABB"
+msgstr "தேர்வு"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ALL_ABB"
+msgstr "எல்லாம் தேர்வு"
+
+msgid "IDS_WEBVIEW_OPT_COPY"
+msgstr "நகல்"
+
+msgid "IDS_WEBVIEW_OPT_PASTE"
+msgstr "ஒட்டு"
+
+msgid "IDS_WEBVIEW_BUTTON_DONE"
+msgstr "முடிந்தது"
+
+msgid "IDS_WEBVIEW_BODY_COPIED_TO_CLIPBOARD"
+msgstr "கிளிப்போர்டிற்கு நகலெடுக்கப்பட்டது."
+
+msgid "IDS_WEBVIEW_BODY_DETAILS"
+msgstr "விவரங்கள்"
+
+msgid "IDS_WEBVIEW_BUTTON_RESET"
+msgstr "ரீசெட்"
+
+msgid "IDS_WEBVIEW_OPT_MUTE"
+msgstr "ஒலிதடு"
+
+msgid "IDS_WEBVIEW_OPT_PAUSE"
+msgstr "இடைநிறுத்துக"
+
+msgid "IDS_BR_POP_ERRORRETRY"
+msgstr "தோல்வி. மீண்டும் முயலுக?"
+
+msgid "IDS_BR_POP_WI_FI_CONNECTION_REQUIRED_CONNECT_TO_WI_FI_NETWORK_AND_TRY_AGAIN"
+msgstr "Wi-Fi இணைப்பு தேவை. Wi-Fi நெட்வொர்க்குடன் இணைத்து மீண்டும் முயலுக."
+
+msgid "IDS_WEBVIEW_HEADER_SET_DATE"
+msgstr "தேதி அமைக்கவும்"
+
+msgid "IDS_WEBVIEW_BUTTON_SET_ABB2"
+msgstr "அமை"
+
+msgid "IDS_WEBVIEW_HEADER_SET_TIME"
+msgstr "நேரம் அமைக்கவும்"
+
+msgid "IDS_BR_OPT_SAVEWEBPAGE"
+msgstr "வலை பக்கம்"
+

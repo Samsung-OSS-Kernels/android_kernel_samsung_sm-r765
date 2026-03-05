@@ -1,0 +1,255 @@
+msgid "IDS_BR_POP_CONNECT_Q"
+msgstr "Пайваст шавем?"
+
+msgid "IDS_BR_POP_DATA_ROAMING_IS_DISABLED_ENABLE_DATA_ROAMING_AND_TRY_AGAIN"
+msgstr "Роуминги иттилоот ғайрифаъол карда шудааст. Роуминги иттилоотро фаъол карда, аз нав кӯшиш кунед."
+
+msgid "IDS_BR_SK_YES"
+msgstr "Ҳа"
+
+msgid "IDS_BR_SK_NO"
+msgstr "Не"
+
+msgid "IDS_BR_POP_STARTING_DOWNLOAD_ING"
+msgstr "Оғозкунии боргирӣ..."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_USE_YOUR_CAMERA"
+msgstr "%1$s (%2$s) барои истифодаи камераи шумо иҷозатро дархост карда истодааст."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_STORE_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "%1$s (%2$s) барои захира кардани иттилоот ба дастгоҳи шумо барои истифодаи онлайн иҷозатро дархост карда истодааст."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_SHOW_NOTIFICATIONS"
+msgstr "%1$s (%2$s) барои намоиши огоҳиҳо иҷозатро дархост карда истодааст."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_ACCESS_YOUR_LOCATION"
+msgstr "%1$s (%2$s) барои пайдо кардани дастрасӣ ба ҷойгиршавии шумо иҷозатро дархост карда истодааст."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_ATTEMPTING_TO_STORE_A_LARGE_AMOUNT_OF_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "%1$s (%2$s) мехоҳад, ки иттилоотро бо ҳаҷми бузург барои истифодаи онлайн ба дастгоҳи шумо захира кунад."
+
+msgid "IDS_BR_OPT_ALLOW"
+msgstr "Иҷозат додан"
+
+msgid "IDS_BR_BODY_SECURITY_CERTIFICATE_PROBLEM_MSG"
+msgstr "Шаҳодатномаи амнияти ин сомона мушкилиҳое дорад."
+
+msgid "IDS_BR_BODY_REMEMBER_PREFERENCE"
+msgstr "Ба ёд гирифтани афзалият."
+
+msgid "IDS_BR_BODY_DESTINATIONS_AUTHENTICATION_REQUIRED"
+msgstr "санҷиши ҳаққоният лозим аст."
+
+msgid "IDS_BR_OPT_RELOAD"
+msgstr "Аз нав бор кардан"
+
+msgid "IDS_BR_OPT_DRAG_AND_DROP"
+msgstr "Кашида партоед"
+
+msgid "IDS_WEBVIEW_OPT_UNMUTE"
+msgstr "Unmute"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IN_NEW_WINDOW_ABB"
+msgstr "Дар равзанаи нав кушодан"
+
+msgid "IDS_WEBVIEW_OPT_CUT_ABB"
+msgstr "Брдн"
+
+msgid "IDS_WEBVIEW_OPT_CLIPBOARD"
+msgstr "Планшет"
+
+msgid "IDS_WEBVIEW_OPT_COPY_IMAGE"
+msgstr "Тасвирро нусха гирифтан"
+
+msgid "IDS_WEBVIEW_OPT_SELECTION_MODE_ABB"
+msgstr "Реҷаи Интихоб"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_WORD"
+msgstr "Интихоби калима"
+
+msgid "IDS_WEBVIEW_BODY_CHECK_WEB_PAGE_URL"
+msgstr "Суроғаи URL-и саҳифаи вебро санҷед"
+
+msgid "IDS_WEBVIEW_BODY_ERROR_PAGE"
+msgstr "Саҳифаи хато"
+
+msgid "IDS_WEBVIEW_BODY_FAILED_TO_LOAD_FRAMES"
+msgstr "Боркунии кадрҳо иҷро нашуд."
+
+msgid "IDS_WEBVIEW_BODY_NETWORK_CONNECTION_NOT_ESTABLISHED_NORMALLY"
+msgstr "Пайвасти шабака ба таври муқаррар танзим нашуд."
+
+msgid "IDS_WEBVIEW_BODY_RELOAD_WEB_PAGE_LATER"
+msgstr "Саҳифаи вебро баъдтар навсозӣ мекунад"
+
+msgid "IDS_WEBVIEW_BODY_THE_MOST_LIKELY_CAUSE_IS_GIVEN_BELOW"
+msgstr "Сабаби имконпазир дар зер тасвир шудааст."
+
+msgid "IDS_WEBVIEW_BODY_UNABLE_TO_RETRIEVE_WEB_PAGE_HWEB_PAGE_MIGHT_BE_TEMPORARILY_DOWN_OR_HAVE_MOVED_TO_NEW_URL"
+msgstr "Овардани саҳифаи Интернет ғайриимкон аст. (Саҳифаи Интернет метавонад мувақаттан дастнорас бошад ё ба суроғаи дигар кӯчонида шуда бошад.)"
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_NOT_AVAILABLE"
+msgstr "Саҳифаи веб дастрас нест."
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_TEMPORARILY_NOT_AVAILABLE"
+msgstr "Саҳифаи веб муваққатан дастрас нест."
+
+msgid "IDS_WEBVIEW_BODY_WHILE_RETRIEVING_WEB_PAGE_PS_FOLLOWING_ERROR_OCCURRED"
+msgstr "Ҳангоми бозёбии саҳифаи веби %s, хатои зерин ба вуҷуд омад."
+
+msgid "IDS_BR_BODY_SAVE_LINK"
+msgstr "Захира кардани пайванд"
+
+msgid "IDS_WEBVIEW_OPT_COPY_TO_CLIPBOARD"
+msgstr "Ба буфери мубодила нусха гирифтан"
+
+msgid "IDS_WEBVIEW_OPT_COPY_VIDEO_URL_ABB"
+msgstr "Нусхагирии URL-и видео"
+
+msgid "IDS_WEBVIEW_OPT_ENABLE_DISABLE_REPEAT_MEDIA_ABB"
+msgstr "Фаъол/ғайриф. к. такрори медиа"
+
+msgid "IDS_WEBVIEW_OPT_FULL_VIEW_ABB"
+msgstr "Намуди пурра"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_VIDEO_IN_NEW_WINDOW_ABB"
+msgstr "Кушодани равзанаи нав"
+
+msgid "IDS_WEBVIEW_OPT_SHOW_HIDE_MEDIA_CONTROLS_ABB"
+msgstr "Нишон д./пинҳон к. ид-ои медиа"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_AN_EMAIL_ADDRESS"
+msgstr "Суроғаи почтаи электрониро ворид кунед."
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_LIST_OF_EMAIL_ADDRESSES_SEPARATED_BY_COMMAS"
+msgstr "Рӯйхати суроғаҳои почтаи электрониро бо вергулҳо ҷудо карда, ворид кунед."
+
+msgid "IDS_WEBVIEW_BODY_YOU_CAN_SEARCH_THIS_INDEX_ENTER_KEYWORDS_C"
+msgstr "Шумо метавонед дар ин индекс ҷустуҷӯ кунед. Ворид кардани калидвожаҳо:"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_FILE"
+msgstr "Бор кардани файл"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_MULTIPLE_FILES"
+msgstr "Бор кардани якчанд файлҳо"
+
+msgid "IDS_WEBVIEW_OPT_COPY_AUDIO_URL_ABB"
+msgstr "Нусха гирифтани URL-и аудио"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IMAGE_IN_NEW_TAB_ABB"
+msgstr "Кушодани тасвир дар забонаи дигар"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_LINK_IN_NEW_TAB_ABB"
+msgstr "Кушодани пайванд дар забонаи дигар"
+
+msgid "IDS_WEBVIEW_OPT_PLAY_AUDIO_IN_NEW_TAB_ABB"
+msgstr "Пахши видео дар забонаи нав"
+
+msgid "IDS_WEBVIEW_OPT_SAVE_IMAGE_ABB"
+msgstr "Захира кардани тасвир"
+
+msgid "IDS_WEBVIEW_OPT_SEARCH_THE_INTERNET_ABB"
+msgstr "Ҷустуҷӯ дар Интернет"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_URL"
+msgstr "URL-ро ворид кунед."
+
+msgid "IDS_WEBVIEW_BODY_FIELD_CANNOT_BE_BLANK"
+msgstr "Майдон холӣ буда наметавонад."
+
+msgid "IDS_WEBVIEW_BODY_INVALID_FORMAT_ENTERED"
+msgstr "Формати нодуруст ворид карда шуд."
+
+msgid "IDS_WEBVIEW_BODY_INVALID_VALUE_ENTERED"
+msgstr "Қимати нодуруст ворид карда шуд."
+
+msgid "IDS_WEBVIEW_BODY_NO_FILES_HAVE_BEEN_SELECTED"
+msgstr "Ягон файл интихоб карда шуд."
+
+msgid "IDS_WEBVIEW_BODY_PLUG_IN_MISSING"
+msgstr "Изофа намерасад"
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_AT_LEAST_PD"
+msgstr "Қимат бояд ақаллан %d бошад."
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_NO_HIGHER_THAN_PD"
+msgstr "Қимат бояд на зиёда аз %d бошад."
+
+msgid "IDS_WEBVIEW_BUTTON_SUBMIT"
+msgstr "Фиристодан"
+
+msgid "IDS_WEBVIEW_OPT_COPY_LINK_URL_ABB"
+msgstr "Нусха г. URL-и пайв."
+
+msgid "IDS_WEBVIEW_OPT_PLAY"
+msgstr "Пахш кардан"
+
+msgid "IDS_WEBVIEW_OPT_TRANSLATE_ABB"
+msgstr "Тарҷума"
+
+msgid "IDS_BR_SK_OK"
+msgstr "OK"
+
+msgid "IDS_BR_SK_CANCEL"
+msgstr "Бекор кардан"
+
+msgid "IDS_BR_BODY_PASSWORD"
+msgstr "Парол"
+
+msgid "IDS_BR_BODY_LOGIN"
+msgstr "Ворид шудан"
+
+msgid "IDS_BR_BODY_LOADING_ING"
+msgstr "Боркунӣ..."
+
+msgid "IDS_BR_BODY_AUTHUSERNAME"
+msgstr "Номи корбар"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ABB"
+msgstr "Интихоб кардан"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ALL_ABB"
+msgstr "Ҳамаро интихоб кардан"
+
+msgid "IDS_WEBVIEW_OPT_COPY"
+msgstr "Нусха"
+
+msgid "IDS_WEBVIEW_OPT_PASTE"
+msgstr "Гузоштан"
+
+msgid "IDS_WEBVIEW_BUTTON_DONE"
+msgstr "Иҷро шуд"
+
+msgid "IDS_WEBVIEW_BODY_COPIED_TO_CLIPBOARD"
+msgstr "Ба клипборд нусхабардорӣ шуд"
+
+msgid "IDS_WEBVIEW_BODY_DETAILS"
+msgstr "Тафсилот"
+
+msgid "IDS_WEBVIEW_BUTTON_RESET"
+msgstr "Барқарор кардан"
+
+msgid "IDS_WEBVIEW_OPT_MUTE"
+msgstr "Бесадо кардан"
+
+msgid "IDS_WEBVIEW_OPT_PAUSE"
+msgstr "Таваққуф додан"
+
+msgid "IDS_BR_POP_ERRORRETRY"
+msgstr "Иҷро нашуд. Аз нав кӯшиш мекунед?"
+
+msgid "IDS_BR_POP_WI_FI_CONNECTION_REQUIRED_CONNECT_TO_WI_FI_NETWORK_AND_TRY_AGAIN"
+msgstr "Пайвастагии Wi-Fi лозим аст. Ба шабакаи Wi-Fi пайваст шуда, аз нав кӯшиш кунед."
+
+msgid "IDS_WEBVIEW_HEADER_SET_DATE"
+msgstr "Танзими сана"
+
+msgid "IDS_WEBVIEW_BUTTON_SET_ABB2"
+msgstr "Тнз"
+
+msgid "IDS_WEBVIEW_HEADER_SET_TIME"
+msgstr "Танзим кардани вақт"
+
+msgid "IDS_BR_OPT_SAVEWEBPAGE"
+msgstr "Саҳифаи веб"
+

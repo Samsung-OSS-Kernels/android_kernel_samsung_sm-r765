@@ -1,0 +1,14 @@
+<manifest>
+	<define>
+		<domain name="gst-plugins-base" />
+	</define>
+	<assign>
+		<filesystem path="/usr/lib/*" label="_" exec_label="none" />
+		<filesystem path="/usr/lib/gstreamer-0.10/*" label="_" exec_label="none" />
+		<filesystem path="/usr/share/gst-plugins-base/license-translations.dict" label="_" />
+		<filesystem path="/usr/share/license/gst-plugins-base" label="_" />
+	</assign>
+	<request>
+		<domain name="gst-plugins-base" />
+	</request>
+</manifest>

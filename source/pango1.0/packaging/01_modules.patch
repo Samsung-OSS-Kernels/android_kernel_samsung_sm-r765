@@ -1,0 +1,124 @@
+diff --git a/pango/modules.c b/pango/modules.c
+index ef952aa..1f32428 100644
+--- a/pango/modules.c
++++ b/pango/modules.c
+@@ -24,6 +24,7 @@
+ #include <string.h>
+ #include <limits.h>
+ #include <errno.h>
++#include <unistd.h>
+ 
+ #include <gmodule.h>
+ #include <glib/gstdio.h>
+@@ -40,6 +41,9 @@ typedef struct _PangoModuleClass PangoModuleClass;
+ #define PANGO_MODULE(module) (G_TYPE_CHECK_INSTANCE_CAST ((module), PANGO_TYPE_MODULE, PangoModule))
+ #define PANGO_IS_MODULE(module)  (G_TYPE_CHECK_INSTANCE_TYPE ((module), PANGO_TYPE_MODULE))
+ 
++#define MODULEFILEEXT ".modules"
++#define MODULEFILEEXT_LEN ((int) strlen (MODULEFILEEXT))
++
+ typedef struct _PangoMapInfo PangoMapInfo;
+ typedef struct _PangoEnginePair PangoEnginePair;
+ typedef struct _PangoSubmap PangoSubmap;
+@@ -527,6 +531,23 @@ read_modules (void)
+   FILE *module_file;
+ 
+   char *file_str =  pango_config_key_get ("Pango/ModuleFiles");
++  char *module_files_d_str = g_build_filename (pango_get_lib_subdirectory (),
++					       MODULE_VERSION,
++					       "module-files.d",
++					       NULL);
++
++#if defined(__linux__) && defined (__i386__)
++  char *compat_module_files_d_str = g_build_filename ("/usr/lib32/pango",
++					       MODULE_VERSION,
++					       "module-files.d",
++					       NULL);
++#elif defined(__linux__) && ( defined (__x86_64__) || defined(__ia64__) )
++  char *compat_module_files_d_str = g_build_filename ("/usr/lib64/pango",
++					       MODULE_VERSION,
++					       "module-files.d",
++					       NULL);
++#endif
++  char *list_str;
+   char **files;
+   int n;
+ 
+@@ -537,7 +558,23 @@ read_modules (void)
+ 				 "pango.modules",
+ 				 NULL);
+ 
+-  files = pango_split_file_list (file_str);
++#if defined(__linux__) && ( defined(__i386__) || defined (__x86_64__) || defined(__ia64__) )
++  /* prefer compat_module_files_d_str over module_files_d_str on the above
++   * arches if it's usable */
++  if (! g_access(compat_module_files_d_str, R_OK|X_OK))
++      list_str = g_strjoin (G_SEARCHPATH_SEPARATOR_S,
++			    file_str,
++			    compat_module_files_d_str,
++			    NULL);
++  else /* continued below */
++#endif
++
++  list_str = g_strjoin (G_SEARCHPATH_SEPARATOR_S,
++			file_str,
++			module_files_d_str,
++			NULL);
++
++  files = pango_split_file_list (list_str);
+ 
+   n = 0;
+   while (files[n])
+@@ -545,17 +582,45 @@ read_modules (void)
+ 
+   while (n-- > 0)
+     {
+-      module_file = g_fopen (files[n], "r");
+-      if (module_file)
+-	{
+-	  const gchar *module_file_dir = g_path_get_dirname (files[n]);
+-	  process_module_file(module_file, module_file_dir);
+-	  g_free ((gpointer) module_file_dir);
+-	  fclose(module_file);
++       GDir *dir = g_dir_open (files[n], 0, NULL);
++      if (dir)
++ 	{
++	  const char *dent;
++
++	  while ((dent = g_dir_read_name (dir)))
++	    {
++	      int len = strlen (dent);
++	      if (len > MODULEFILEEXT_LEN && strcmp (dent + len - MODULEFILEEXT_LEN, MODULEFILEEXT) == 0)
++		{
++		  gchar *pathname = g_build_filename (files[n], dent, NULL);
++		  module_file = g_fopen (pathname, "r");
++		  if (module_file)
++		    {
++		      process_module_file(module_file, pango_get_sysconf_subdirectory ());
++		      fclose(module_file);
++		    }
++		  g_free (pathname);
++		}
++	    }
++	  g_dir_close (dir);
+ 	}
++      else
++	{
++	  module_file = g_fopen (files[n], "r");
++	  if (module_file)
++	    {
++	      process_module_file(module_file, pango_get_sysconf_subdirectory ());
++	      fclose(module_file);
++	    }
++        }
+     }
+ 
+   g_strfreev (files);
++  g_free (list_str);
++  g_free (module_files_d_str);
++#if defined(__linux__) && ( defined(__i386__) || defined (__x86_64__) || defined(__ia64__) )
++  g_free (compat_module_files_d_str);
++#endif
+   g_free (file_str);
+ 
+   dlloaded_engines = g_slist_reverse (dlloaded_engines);

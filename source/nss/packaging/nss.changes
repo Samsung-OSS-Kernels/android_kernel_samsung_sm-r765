@@ -1,0 +1,18 @@
+* Tue Mar 22 2016 DoHyung Kim <dohyung2.kim@samsung.com> - None 
+- PROJECT: external/nss
+- COMMIT_ID: df9d8c7902ec730e67904dc820af9531432ee7ae
+- BRANCH: master
+- PATCHSET_REVISION: df9d8c7902ec730e67904dc820af9531432ee7ae
+- CHANGE_OWNER: \"DoHyung Kim\" <dohyung2.kim@samsung.com>
+- PATCHSET_UPLOADER: \"DoHyung Kim\" <dohyung2.kim@samsung.com>
+- CHANGE_URL: http://slp-info.sec.samsung.net/gerrit/2838211
+- PATCHSET_REVISION: df9d8c7902ec730e67904dc820af9531432ee7ae
+- TAGGER: Dohyung Kim <dohyung2.kim@samsung.com>
+- Gerrit patchset approval info:
+- UkJung Kim <ujkim@samsung.com> Code-Review : 2
+- DoHyung Kim <dohyung2.kim@samsung.com> Verified : 1
+- CHANGE_SUBJECT: Import 3.21.1(from opensuse)
+
+- Import 3.21.1(from opensuse)
+
+

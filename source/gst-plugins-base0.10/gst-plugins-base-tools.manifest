@@ -1,0 +1,25 @@
+<manifest>
+	<define>
+		<domain name="gst-plugins-base-tools" />
+		<request>
+			<smack request="gstreamer" type="rwxat" />
+			<smack request="system::media" type="rwxat" />
+			<smack request="system::homedir" type="rwxat" />
+			<smack request="device::app_logging" type="rwxat" />
+			<smack request="device::sys_logging" type="rwxat" />
+			<smack request="device::hwcodec" type="rw" />
+			<smack request="sys-assert::core" type="rw" />
+			<smack request="xorg" type="rw" />
+			<smack request="tizen::vconf::public::r" type="r" />
+			<smack request="tizen::vconf::platform::rw" type="rw" />
+		</request>
+	</define>
+	<assign>
+		<filesystem path="/usr/share/license/gst-plugins-base-tools" label="_" />
+		<filesystem path="/usr/bin/gst-discoverer-0.10" label="_" exec_label="gst-plugins-base-tools" />
+	</assign>
+	<request>
+		<domain name="gst-plugins-base-tools" />
+	</request>
+</manifest>
+

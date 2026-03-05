@@ -1,0 +1,255 @@
+msgid "IDS_BR_POP_CONNECT_Q"
+msgstr "Туташуубу?"
+
+msgid "IDS_BR_POP_DATA_ROAMING_IS_DISABLED_ENABLE_DATA_ROAMING_AND_TRY_AGAIN"
+msgstr "Айтымдар роуминги иштен чыгарылды. Айтымдар роумингин иштетип, дагы бир жолу аракет кылып көрүңүз."
+
+msgid "IDS_BR_SK_YES"
+msgstr "Ооба"
+
+msgid "IDS_BR_SK_NO"
+msgstr "Жок"
+
+msgid "IDS_BR_POP_STARTING_DOWNLOAD_ING"
+msgstr "Жүктөөнү баштоодо..."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_USE_YOUR_CAMERA"
+msgstr "%1$s (%2$s) камераңызды колдонууга уруксат суроодо."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_STORE_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "%1$s (%2$s) офлайн колдонуу үчүн түзмөгүңүзгө маалыматтарды сактоого уруксат суроодо."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_SHOW_NOTIFICATIONS"
+msgstr "%1$s (%2$s) эскертүүлөрдү көрсөтүүгө уруксат суроодо."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_ACCESS_YOUR_LOCATION"
+msgstr "%1$s (%2$s) жайгашууңузга кошулууга уруксат суроодо."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_ATTEMPTING_TO_STORE_A_LARGE_AMOUNT_OF_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "Офлайн колдонууга, %1$s (%2$s) түзмөгүңүзгө чоң өлчөмдөгү маалыматтарды сактоого аракет кылууда."
+
+msgid "IDS_BR_OPT_ALLOW"
+msgstr "Уруксат бер"
+
+msgid "IDS_BR_BODY_SECURITY_CERTIFICATE_PROBLEM_MSG"
+msgstr "Бул сайттын коопсуздук тастыктамасы менен көйгөй бар."
+
+msgid "IDS_BR_BODY_REMEMBER_PREFERENCE"
+msgstr "Артык көрүүнү эстеп калуу"
+
+msgid "IDS_BR_BODY_DESTINATIONS_AUTHENTICATION_REQUIRED"
+msgstr "Накталыгын аныктоо талап кылынат."
+
+msgid "IDS_BR_OPT_RELOAD"
+msgstr "Кайра жүктөө"
+
+msgid "IDS_BR_OPT_DRAG_AND_DROP"
+msgstr "Сүйрөп, таштоо"
+
+msgid "IDS_WEBVIEW_OPT_UNMUTE"
+msgstr "Unmute"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IN_NEW_WINDOW_ABB"
+msgstr "Жаңы терезеден ачуу"
+
+msgid "IDS_WEBVIEW_OPT_CUT_ABB"
+msgstr "Кесүү"
+
+msgid "IDS_WEBVIEW_OPT_CLIPBOARD"
+msgstr "Буфер"
+
+msgid "IDS_WEBVIEW_OPT_COPY_IMAGE"
+msgstr "Сүрөт көчүрүү"
+
+msgid "IDS_WEBVIEW_OPT_SELECTION_MODE_ABB"
+msgstr "Тандоо режими"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_WORD"
+msgstr "Сөз тандаңыз"
+
+msgid "IDS_WEBVIEW_BODY_CHECK_WEB_PAGE_URL"
+msgstr "URL веб-барагын текшериңиз"
+
+msgid "IDS_WEBVIEW_BODY_ERROR_PAGE"
+msgstr "Ката бети"
+
+msgid "IDS_WEBVIEW_BODY_FAILED_TO_LOAD_FRAMES"
+msgstr "Рамкаларды жүктөө кыйрады."
+
+msgid "IDS_WEBVIEW_BODY_NETWORK_CONNECTION_NOT_ESTABLISHED_NORMALLY"
+msgstr "Тармак туташуусу нормалдуу түрдө орнотулган эмес."
+
+msgid "IDS_WEBVIEW_BODY_RELOAD_WEB_PAGE_LATER"
+msgstr "Веб-баракты кийинчерээк кайра жүктөңүз"
+
+msgid "IDS_WEBVIEW_BODY_THE_MOST_LIKELY_CAUSE_IS_GIVEN_BELOW"
+msgstr "Эң эле ыктымал себеби төмөндө берилген."
+
+msgid "IDS_WEBVIEW_BODY_UNABLE_TO_RETRIEVE_WEB_PAGE_HWEB_PAGE_MIGHT_BE_TEMPORARILY_DOWN_OR_HAVE_MOVED_TO_NEW_URL"
+msgstr "Веб-барак алуу мүмкүн эмес. (Веб-барак убактылуу иштебеши мүмкүн же жаңы URL'ге көчүп кеткен.)"
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_NOT_AVAILABLE"
+msgstr "Веб-барак байкалбайт."
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_TEMPORARILY_NOT_AVAILABLE"
+msgstr "Веб-барак убактылуу байкалбайт."
+
+msgid "IDS_WEBVIEW_BODY_WHILE_RETRIEVING_WEB_PAGE_PS_FOLLOWING_ERROR_OCCURRED"
+msgstr "%s веб-барагын кайтарууда, төмөнкү ката пайда болду."
+
+msgid "IDS_BR_BODY_SAVE_LINK"
+msgstr "Шилтемени сактоо"
+
+msgid "IDS_WEBVIEW_OPT_COPY_TO_CLIPBOARD"
+msgstr "Буферге көчүрүү"
+
+msgid "IDS_WEBVIEW_OPT_COPY_VIDEO_URL_ABB"
+msgstr "Видео URL'ун көчүрүү"
+
+msgid "IDS_WEBVIEW_OPT_ENABLE_DISABLE_REPEAT_MEDIA_ABB"
+msgstr "Медиа. кайтал. иштет./иш. чыг."
+
+msgid "IDS_WEBVIEW_OPT_FULL_VIEW_ABB"
+msgstr "Толук көрүнүш"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_VIDEO_IN_NEW_WINDOW_ABB"
+msgstr "Жаңы терезеден видео ачуу"
+
+msgid "IDS_WEBVIEW_OPT_SHOW_HIDE_MEDIA_CONTROLS_ABB"
+msgstr "Медиа көзөм. көрсөт./жашыр."
+
+msgid "IDS_WEBVIEW_BODY_ENTER_AN_EMAIL_ADDRESS"
+msgstr "Email дарек киргизиңиз."
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_LIST_OF_EMAIL_ADDRESSES_SEPARATED_BY_COMMAS"
+msgstr "Үтүрлөр менен ажыратылган email даректерин киргизиңиз."
+
+msgid "IDS_WEBVIEW_BODY_YOU_CAN_SEARCH_THIS_INDEX_ENTER_KEYWORDS_C"
+msgstr "Сиз бул индексти издесеңиз болот. Ачкычсөздөрдү киргизүү:"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_FILE"
+msgstr "Файл жүктөп киргизүү"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_MULTIPLE_FILES"
+msgstr "Бир нече файлды жүктөп киргизүү"
+
+msgid "IDS_WEBVIEW_OPT_COPY_AUDIO_URL_ABB"
+msgstr "Аудио URL'ди көчүрүү"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IMAGE_IN_NEW_TAB_ABB"
+msgstr "Сүрөттү жаңы кыстырмада ачуу"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_LINK_IN_NEW_TAB_ABB"
+msgstr "Шилтемени жаңы кыстырмада ачуу"
+
+msgid "IDS_WEBVIEW_OPT_PLAY_AUDIO_IN_NEW_TAB_ABB"
+msgstr "Жаңы кыстырмадан аудио ойнотуу"
+
+msgid "IDS_WEBVIEW_OPT_SAVE_IMAGE_ABB"
+msgstr "Сүрөттү сактоо"
+
+msgid "IDS_WEBVIEW_OPT_SEARCH_THE_INTERNET_ABB"
+msgstr "Интернеттен издөө"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_URL"
+msgstr "URL киргизүү."
+
+msgid "IDS_WEBVIEW_BODY_FIELD_CANNOT_BE_BLANK"
+msgstr "Талаа бош болбошу керек."
+
+msgid "IDS_WEBVIEW_BODY_INVALID_FORMAT_ENTERED"
+msgstr "Жараксыз формат киргизилди."
+
+msgid "IDS_WEBVIEW_BODY_INVALID_VALUE_ENTERED"
+msgstr "Жараксыз маани киргизилди."
+
+msgid "IDS_WEBVIEW_BODY_NO_FILES_HAVE_BEEN_SELECTED"
+msgstr "Эч кандай файл тандалган жок."
+
+msgid "IDS_WEBVIEW_BODY_PLUG_IN_MISSING"
+msgstr "Кондурма жок болууда"
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_AT_LEAST_PD"
+msgstr "Маани кеминде %d болушу керек."
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_NO_HIGHER_THAN_PD"
+msgstr "Маани %d жогору болбошу керек."
+
+msgid "IDS_WEBVIEW_BUTTON_SUBMIT"
+msgstr "Тапшыр"
+
+msgid "IDS_WEBVIEW_OPT_COPY_LINK_URL_ABB"
+msgstr "URL шилтем. көчүрүү"
+
+msgid "IDS_WEBVIEW_OPT_PLAY"
+msgstr "Ойнотуу"
+
+msgid "IDS_WEBVIEW_OPT_TRANSLATE_ABB"
+msgstr "Которуу"
+
+msgid "IDS_BR_SK_OK"
+msgstr "ОК"
+
+msgid "IDS_BR_SK_CANCEL"
+msgstr "Артка"
+
+msgid "IDS_BR_BODY_PASSWORD"
+msgstr "Сырсөз"
+
+msgid "IDS_BR_BODY_LOGIN"
+msgstr "Кирүү"
+
+msgid "IDS_BR_BODY_LOADING_ING"
+msgstr "Жүктөлүүдө..."
+
+msgid "IDS_BR_BODY_AUTHUSERNAME"
+msgstr "Колдонуучу аты"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ABB"
+msgstr "Тандоо"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ALL_ABB"
+msgstr "Баарын тандоо"
+
+msgid "IDS_WEBVIEW_OPT_COPY"
+msgstr "Көчүрүү"
+
+msgid "IDS_WEBVIEW_OPT_PASTE"
+msgstr "Коюу"
+
+msgid "IDS_WEBVIEW_BUTTON_DONE"
+msgstr "Бүттү"
+
+msgid "IDS_WEBVIEW_BODY_COPIED_TO_CLIPBOARD"
+msgstr "Буферге көчүрүлдү"
+
+msgid "IDS_WEBVIEW_BODY_DETAILS"
+msgstr "Маалымат"
+
+msgid "IDS_WEBVIEW_BUTTON_RESET"
+msgstr "Кайра кой"
+
+msgid "IDS_WEBVIEW_OPT_MUTE"
+msgstr "Үнсүз"
+
+msgid "IDS_WEBVIEW_OPT_PAUSE"
+msgstr "Тынытуу"
+
+msgid "IDS_BR_POP_ERRORRETRY"
+msgstr "Кыйрады. Дагы аракет кылуубу?"
+
+msgid "IDS_BR_POP_WI_FI_CONNECTION_REQUIRED_CONNECT_TO_WI_FI_NETWORK_AND_TRY_AGAIN"
+msgstr "Wi-Fi'га туташуу талап кылынат. Wi-Fi тармагына туташып, дагы бир жолу аракет кылыңыз."
+
+msgid "IDS_WEBVIEW_HEADER_SET_DATE"
+msgstr "Күндү коюу"
+
+msgid "IDS_WEBVIEW_BUTTON_SET_ABB2"
+msgstr "Орн."
+
+msgid "IDS_WEBVIEW_HEADER_SET_TIME"
+msgstr "Убакыт коюу"
+
+msgid "IDS_BR_OPT_SAVEWEBPAGE"
+msgstr "Веб-барак"
+

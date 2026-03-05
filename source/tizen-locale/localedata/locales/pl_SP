@@ -1,0 +1,75 @@
+escape_char     /
+comment_char    %
+
+% Polish language locale for Silesian
+
+LC_IDENTIFICATION
+title      "Polish language locale for Silesian"
+source     ""
+address    ""
+contact    ""
+email      ""
+tel        ""
+fax        ""
+language   "Polish"
+territory  "Silesian"
+revision   "1.0"
+date       ""
+
+category "pl_SP:2000";LC_IDENTIFICATION
+category "pl_SP:2000";LC_COLLATE
+category "pl_SP:2000";LC_CTYPE
+category "pl_SP:2000";LC_MESSAGES
+category "pl_SP:2000";LC_MONETARY
+category "pl_SP:2000";LC_NUMERIC
+category "pl_SP:2000";LC_TIME
+category "pl_SP:2000";LC_PAPER
+category "pl_SP:2000";LC_MEASUREMENT
+category "pl_SP:2000";LC_TELEPHONE
+category "pl_SP:2000";LC_ADDRESS
+category "pl_SP:2000";LC_NAME
+END LC_IDENTIFICATION
+
+LC_CTYPE
+copy "pl_PL"
+END LC_CTYPE
+
+LC_COLLATE
+copy "pl_PL"
+END LC_COLLATE
+
+LC_MONETARY
+copy "pl_PL"
+END LC_MONETARY
+
+LC_NUMERIC
+copy "pl_PL"
+END LC_NUMERIC
+
+LC_TIME
+copy "pl_PL"
+END LC_TIME
+
+LC_MESSAGES
+copy "pl_PL"
+END LC_MESSAGES
+
+LC_MEASUREMENT
+copy "pl_PL"
+END LC_MEASUREMENT
+
+LC_PAPER
+copy "pl_PL"
+END LC_PAPER
+
+LC_TELEPHONE
+copy "pl_PL"
+END LC_TELEPHONE
+
+LC_NAME
+copy "pl_PL"
+END LC_NAME
+
+LC_ADDRESS
+copy "pl_PL"
+END LC_ADDRESS

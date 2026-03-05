@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InputColorTable>
+	<Themes name="A">
+		<Theme index="0">
+			<InputColorInfo hue="198" saturation="100" value="100"/>
+		</Theme>
+	</Themes>
+</InputColorTable>

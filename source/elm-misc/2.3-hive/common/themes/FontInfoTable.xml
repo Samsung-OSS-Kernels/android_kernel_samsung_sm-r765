@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FontInfoTable>
+	<FontInfo id="T020" typeface="Condensed" style="L" size="38" />
+	<FontInfo id="T0203" typeface="Condensed" style="R" size="30" />
+	<FontInfo id="T0204" typeface="Condensed" style="R" size="21" />
+	<FontInfo id="T023" style="L" size="36" giant="true" />
+	<FontInfo id="T023P" style="L" size="36" giant="true" />
+	<FontInfo id="T023D" style="L" size="36" giant="true" />
+	<FontInfo id="T024" style="R" size="29" />
+	<FontInfo id="T024S" style="R" size="29" />
+	<FontInfo id="T024P" style="R" size="29" />
+	<FontInfo id="T024D" style="R" size="29" />
+	<FontInfo id="T024L1" style="R" size="24" />
+	<FontInfo id="T024L1P" style="R" size="24" />
+	<FontInfo id="T024L1D" style="R" size="24" />
+	<FontInfo id="T024L2" style="R" size="29" />
+	<FontInfo id="T024L2P" style="R" size="29" />
+	<FontInfo id="T024L2D" style="R" size="29" />
+	<FontInfo id="T025" style="L" size="29" />
+	<FontInfo id="T0231" style="L" size="29" />
+	<FontInfo id="T0231P" style="R" size="30" />
+	<FontInfo id="T0231D" style="R" size="30" />
+	<FontInfo id="T027L1" style="R" size="32" />
+	<FontInfo id="T027L2" style="R" size="27" />
+	<FontInfo id="T0222L1" style="L" size="32" />
+	<FontInfo id="T0222L2" style="L" size="29" />
+	<FontInfo id="T042" style="L" size="27" />
+	<FontInfo id="T042P" style="L" size="27" />
+	<FontInfo id="T042D" style="L" size="27" />
+	<FontInfo id="T042S" style="L" size="27" />
+	<FontInfo id="T033" style="L" size="30" />
+	<FontInfo id="T033P" style="L" size="30" />
+	<FontInfo id="T033D" style="L" size="30" />
+	<FontInfo id="T043" typeface="Condensed" style="L" size="22" />
+	<FontInfo id="T043P" typeface="Condensed" style="L" size="22" />
+	<FontInfo id="T043F" typeface="Condensed" style="L" size="22" />
+	<FontInfo id="T043D" typeface="Condensed" style="L" size="22" />
+	<FontInfo id="T044" typeface="Condensed" style="L" size="22" />
+	<FontInfo id="T044P" typeface="Condensed" style="L" size="22" />
+	<FontInfo id="T044F" typeface="Condensed" style="L" size="22" />
+	<FontInfo id="T044D" typeface="Condensed" style="L" size="22" />
+	<FontInfo id="T051L1" style="L" size="30" />
+	<FontInfo id="T051L1P" style="L" size="30" />
+	<FontInfo id="T051L1D" style="L" size="30" />
+	<FontInfo id="T051L2" typeface="Condensed" style="L" size="36" />
+	<FontInfo id="T051L2P" typeface="Condensed" style="L" size="36" />
+	<FontInfo id="T051L2D" typeface="Condensed" style="L" size="36" />
+	<FontInfo id="T051L2F" typeface="Condensed" style="L" size="36" />
+	<FontInfo id="T059L1" style="L" size="30" />
+	<FontInfo id="T059L2" style="L" size="30" />
+	<FontInfo id="T0511" style="L" size="33" />
+	<FontInfo id="T057L1" style="L" size="29" />
+	<FontInfo id="T057L1P" style="L" size="21" />
+	<FontInfo id="T057L1D" style="L" size="21" />
+	<FontInfo id="T057L2" style="L" size="29" />
+	<FontInfo id="T057L2P" style="L" size="21" />
+	<FontInfo id="T057L2D" style="L" size="21" />
+	<FontInfo id="T057L3" style="L" size="29" />
+	<FontInfo id="T057L3P" style="L" size="29" />
+	<FontInfo id="T057L3D" style="L" size="29" />
+	<FontInfo id="T0601" style="L" size="24" />
+	<FontInfo id="T0601P" style="L" size="24" />
+	<FontInfo id="T0601D" style="L" size="24" />
+	<FontInfo id="T071" style="R" size="22" />
+	<FontInfo id="T1011" style="L" size="36" giant="true" />
+	<FontInfo id="T1011D" style="L" size="36" giant="true" />
+	<FontInfo id="T1012" style="L" size="36" giant="true" />
+	<FontInfo id="T1013" style="L" size="36" giant="true" />
+	<FontInfo id="T1014" style="L" size="36" giant="true" />
+	<FontInfo id="T1015" style="L" size="36" giant="true" />
+	<FontInfo id="T1061" style="L" size="30" />
+	<FontInfo id="T1062" style="L" size="30" />
+	<FontInfo id="T1063" style="L" size="30" />
+	<FontInfo id="T1064" style="L" size="30" />
+	<FontInfo id="T1065" style="L" size="30" />
+	<FontInfo id="T1066" style="L" size="30" />
+	<FontInfo id="T1067" style="L" size="30" />
+	<FontInfo id="T1068" style="L" size="30" />
+	<FontInfo id="T1069" style="L" size="30" />
+	<FontInfo id="T1070" style="L" size="30" />
+	<FontInfo id="T111" style="L" size="21" />
+	<FontInfo id="T111P" style="L" size="21" />
+	<FontInfo id="T111S" style="L" size="21" />
+	<FontInfo id="T111D" style="L" size="21" />
+	<FontInfo id="T112" style="L" size="21" />
+	<FontInfo id="T1121" style="L" size="21" />
+	<FontInfo id="T113" style="L" size="18" />
+	<FontInfo id="T113P" style="L" size="18" />
+	<FontInfo id="T114P" style="L" size="39" />
+	<FontInfo id="T115" style="L" size="54" />
+	<FontInfo id="T116" style="L" size="30" />
+	<FontInfo id="T1117" style="L" size="34" />
+	<FontInfo id="T1117P" style="L" size="34" />
+	<FontInfo id="T1117S" style="L" size="34" />
+	<FontInfo id="T1117D" style="L" size="34" />
+	<FontInfo id="T121P" style="L" size="29" />
+	<FontInfo id="T122P" style="L" size="30" />
+	<FontInfo id="T121" typeface="Condensed" style="L" size="38" />
+	<FontInfo id="T1211" typeface="Condensed" style="L" size="21" />
+	<FontInfo id="T1221" style="L" size="32" />
+	<FontInfo id="T123" style="L" size="29" giant="true" />
+	<FontInfo id="T1232" style="L" size="72" />
+	<FontInfo id="T1232P" style="L" size="72" />
+	<FontInfo id="T1232D" style="L" size="72" />
+	<FontInfo id="T1233" style="L" size="56" />
+	<FontInfo id="T1233P" style="L" size="56" />
+	<FontInfo id="T1233D" style="L" size="56" />
+	<FontInfo id="T1234" style="R" size="30" />
+	<FontInfo id="T1234P" style="R" size="30" />
+	<FontInfo id="T1234D" style="R" size="30" />
+	<FontInfo id="T1234S" style="L" size="42" />
+	<FontInfo id="T1235" style="L" size="30" />
+	<FontInfo id="T1235P" style="L" size="30" />
+	<FontInfo id="T1235D" style="L" size="30" />
+	<FontInfo id="T1236" style="L" size="30" giant="true" />
+	<FontInfo id="T1236P" style="L" size="30" giant="true" />
+	<FontInfo id="T1236D" style="L" size="30" giant="true" />
+	<FontInfo id="T12351" style="L" size="27" giant="true" />
+	<FontInfo id="T12351P" style="L" size="27" giant="true" />
+	<FontInfo id="T12351D" style="L" size="27" giant="true" />
+	<FontInfo id="T12351E1" style="L" size="27" giant="true" />
+	<FontInfo id="T125L1" style="L" size="21" />
+	<FontInfo id="T125L1P" style="L" size="21" />
+	<FontInfo id="T125L1D" style="L" size="21" />
+	<FontInfo id="T124E1" style="L" size="21" />
+	<FontInfo id="T1235" style="L" size="72" />
+	<FontInfo id="T1235P" style="L" size="72" />
+	<FontInfo id="T1235D" style="L" size="72" />
+	<FontInfo id="T126" style="L" size="36" />
+	<FontInfo id="T126P" style="L" size="36" />
+	<FontInfo id="T126D" style="L" size="36" />
+	<FontInfo id="T127" style="L" size="24" />
+	<FontInfo id="T127P" style="L" size="24" />
+	<FontInfo id="T127D" style="L" size="24" />
+	<FontInfo id="T128" style="L" size="29" giant="true" />
+	<FontInfo id="T129" style="L" size="29" giant="true" />
+	<FontInfo id="T129P" style="L" size="29" giant="true" />
+	<FontInfo id="T129D" style="L" size="29" giant="true" />
+	<FontInfo id="T131" style="R" size="30" />
+	<FontInfo id="T131P" style="R" size="30" />
+	<FontInfo id="T131D" style="R" size="30" />
+	<FontInfo id="T130" style="R" size="24" />
+	<FontInfo id="T130P" style="R" size="24" />
+	<FontInfo id="T130D" style="R" size="24" />
+	<FontInfo id="T132" style="R" size="27" />
+	<FontInfo id="T132P" style="R" size="27" />
+	<FontInfo id="T132D" style="R" size="27" />
+</FontInfoTable>

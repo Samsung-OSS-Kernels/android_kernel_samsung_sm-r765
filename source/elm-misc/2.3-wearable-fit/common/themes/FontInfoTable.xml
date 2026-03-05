@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FontInfoTable>
+	<FontInfo id="T020" typeface="Condensed" style="R" size="28" />
+	<FontInfo id="T128" typeface="Condensed" style="R" size="30" giant="true" />
+	<FontInfo id="T023" typeface="Condensed" style="R" size="34" giant="true" />
+	<FontInfo id="T023P" typeface="Condensed" style="R" size="34" giant="true" />
+	<FontInfo id="T023D" typeface="Condensed" style="R" size="34" giant="true" />
+	<FontInfo id="T023L1" typeface="Condensed" style="R" size="34" giant="true" />
+	<FontInfo id="T023L1P" typeface="Condensed" style="R" size="34" giant="true" />
+	<FontInfo id="T023L1D" typeface="Condensed" style="R" size="34" giant="true" />
+	<FontInfo id="T023L2" typeface="Condensed" style="R" size="34" giant="true" />
+	<FontInfo id="T023L2P" typeface="Condensed" style="R" size="34" giant="true" />
+	<FontInfo id="T023L2D" typeface="Condensed" style="R" size="34" giant="true" />
+	<FontInfo id="T024" typeface="Condensed" style="R" size="28" giant="true" />
+	<FontInfo id="T024P" typeface="Condensed" style="R" size="28" giant="true" />
+	<FontInfo id="T024D" typeface="Condensed" style="R" size="28" giant="true" />
+	<FontInfo id="T024L2" typeface="Condensed" style="R" size="28" giant="true" />
+	<FontInfo id="T024L2P" typeface="Condensed" style="R" size="28" giant="true" />
+	<FontInfo id="T024L2D" typeface="Condensed" style="R" size="28" giant="true" />
+	<FontInfo id="T027L1" typeface="Condensed" style="R" size="28" />
+	<FontInfo id="T025" typeface="Condensed" style="R" size="30" />
+	<FontInfo id="T025P" typeface="Condensed" style="R" size="30" />
+	<FontInfo id="T026" typeface="Condensed" style="R" size="30" giant="true" />
+	<FontInfo id="T026P" typeface="Condensed" style="R" size="30" giant="true" />
+	<FontInfo id="T028" typeface="Condensed" style="R" size="30" giant="true" />
+	<FontInfo id="T028D" typeface="Condensed" style="R" size="30" giant="true" />
+	<FontInfo id="T029" typeface="Condensed" style="R" size="30" giant="true" />
+	<FontInfo id="T029D" typeface="Condensed" style="R" size="30" giant="true" />
+	<FontInfo id="T030" typeface="Condensed" style="R" size="32" giant="true" />
+	<FontInfo id="T030P" typeface="Condensed" style="R" size="32" giant="true" />
+	<FontInfo id="T030D" typeface="Condensed" style="R" size="32" giant="true" />
+	<FontInfo id="T051L1" typeface="Condensed" style="R" size="30" />
+	<FontInfo id="T051L1P" typeface="Condensed" style="R" size="30" />
+	<FontInfo id="T051L1D" typeface="Condensed" style="R" size="30" />
+	<FontInfo id="T1232E2" typeface="Condensed" style="R" size="40" />
+	<FontInfo id="T1232E2P" typeface="Condensed" style="R" size="40" />
+	<FontInfo id="T1232E2D" typeface="Condensed" style="R" size="40" />
+	<FontInfo id="T1232E1" typeface="SNum-3T" style="R" size="72" />
+	<FontInfo id="T1232E1P" typeface="SNum-3T" style="R" size="72" />
+	<FontInfo id="T1232E1D" typeface="SNum-3T" style="R" size="72" />
+	<FontInfo id="T1233" typeface="Condensed" style="R" size="28" giant="true" />
+	<FontInfo id="T1233P" typeface="Condensed" style="R" size="28" giant="true" />
+	<FontInfo id="T1233D" typeface="Condensed" style="R" size="28" giant="true" />
+	<FontInfo id="T1234" typeface="Condensed" style="R" size="34" />
+	<FontInfo id="T1234P" typeface="Condensed" style="R" size="34" />
+	<FontInfo id="T1234D" typeface="Condensed" style="R" size="34" />
+	<FontInfo id="T057L1" typeface="Condensed" style="R" size="28" />
+	<FontInfo id="T050" typeface="Condensed" style="R" size="28" />
+	<FontInfo id="T053" typeface="Condensed" style="R" size="30" giant="true" />
+	<FontInfo id="T052" typeface="Condensed" style="R" size="28" />
+	<FontInfo id="T052P" typeface="Condensed" style="R" size="28" />
+	<FontInfo id="T052D" typeface="Condensed" style="R" size="28" />
+	<FontInfo id="T051L2" typeface="Condensed" style="R" size="30" />
+	<FontInfo id="T051L2P" typeface="Condensed" style="R" size="30" />
+	<FontInfo id="T051L2D" typeface="Condensed" style="R" size="30" />
+</FontInfoTable>

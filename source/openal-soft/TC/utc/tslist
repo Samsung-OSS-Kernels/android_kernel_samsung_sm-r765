@@ -1,0 +1,5 @@
+./utc_openal_soft_state_func
+./utc_openal_soft_context_func
+./utc_openal_soft_listener_func
+./utc_openal_soft_buffer_func
+./utc_openal_soft_source_func

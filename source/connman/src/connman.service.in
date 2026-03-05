@@ -1,0 +1,16 @@
+[Unit]
+Description=Connection service
+Requires=dbus.socket net-config.service
+After=dbus.socket net-config.service
+
+[Service]
+Type=dbus
+BusName=net.connman
+SmackProcessLabel=connman
+ExecStartPre=/usr/bin/dbus-send --system --dest=net.netconfig / net.netconfig.auto.activate
+Restart=on-failure
+ExecStart=/usr/sbin/connmand -n
+Sockets=connman.socket
+
+[Install]
+WantedBy=multi-user.target

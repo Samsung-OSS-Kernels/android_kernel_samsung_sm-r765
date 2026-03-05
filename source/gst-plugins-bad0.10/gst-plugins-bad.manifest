@@ -1,0 +1,8 @@
+<manifest>
+	<assign>
+		<filesystem path="/usr/lib/gstreamer-0.10/*" label="_" exec_label="none" />
+	</assign>
+	<request>
+		<domain name="_" />
+	</request>
+</manifest>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ChangeableColorTable num="1">
+	<Theme style="Dark">
+		<ChangeableColorInfo id="B011" inputColor="-" hue="0" saturation="0" value="0" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B011D" inputColor="-" hue="0" saturation="0" value="0" alpha="60" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B013" inputColor="-" hue="0" saturation="0" value="100" alpha="15" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B012L4" inputColor="1" hue="0" saturation="0" value="0" alpha="30" />
+		<ChangeableColorInfo id="W158" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W158E2" inputColor="-" hue="0" saturation="0" value="100" alpha="30" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W160" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W159" inputColor="-" hue="0" saturation="0" value="100" alpha="50" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B0211" inputColor="-" hue="0" saturation="0" value="100" alpha="15" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B0212" inputColor="-" hue="0" saturation="0" value="0" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B0212P" inputColor="-" hue="0" saturation="0" value="15" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W021L2" inputColor="-" hue="0" saturation="0" value="100" alpha="15" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B0213" inputColor="-" hue="0" saturation="0" value="19" alpha="95" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B0213P" inputColor="-" hue="0" saturation="0" value="39" alpha="95" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B0213D" inputColor="-" hue="0" saturation="0" value="35" alpha="95" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B0214" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B0214D" inputColor="-" hue="0" saturation="0" value="100" alpha="30" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B0215" inputColor="1" hue="0" saturation="0" value="0" alpha="15" />
+		<ChangeableColorInfo id="B0216" inputColor="-" hue="0" saturation="0" value="100" alpha="15" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B029" inputColor="1" hue="0" saturation="0" value="-10" alpha="100" />
+		<ChangeableColorInfo id="B0217" inputColor="-" hue="0" saturation="0" value="10" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B0217P" inputColor="-" hue="0" saturation="0" value="20" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B0219" inputColor="-" hue="0" saturation="0" value="0" alpha="75" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B0220L1" inputColor="-" hue="0" saturation="0" value="91" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B0220L2" inputColor="-" hue="0" saturation="0" value="100" alpha="80" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B018" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="B019" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="W011L1" inputColor="1" hue="0" saturation="0" value="-30" alpha="100" />
+		<ChangeableColorInfo id="W011L1P" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="W011L1D" inputColor="1" hue="0" saturation="0" value="-65" alpha="100" />
+		<ChangeableColorInfo id="W016" inputColor="-" hue="0" saturation="0" value="0" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W016P" inputColor="1" hue="0" saturation="0" value="-60" alpha="100" />
+		<ChangeableColorInfo id="W016D" inputColor="-" hue="0" saturation="0" value="0" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W011L2" inputColor="1" hue="0" saturation="0" value="-30" alpha="100" />
+		<ChangeableColorInfo id="W011L2P" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="W011L2D" inputColor="1" hue="0" saturation="0" value="-65" alpha="100" />
+		<ChangeableColorInfo id="W0111" inputColor="1" hue="0" saturation="0" value="-80" alpha="100" />
+		<ChangeableColorInfo id="W0111P" inputColor="1" hue="0" saturation="0" value="-60" alpha="100" />
+		<ChangeableColorInfo id="W0111D" inputColor="1" hue="0" saturation="0" value="-90" alpha="100" />
+		<ChangeableColorInfo id="W012i" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="W012iP" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="W012iD" inputColor="1" hue="0" saturation="0" value="-50" alpha="100" />
+		<ChangeableColorInfo id="W013L1" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="W013L1D" inputColor="1" hue="0" saturation="0" value="-80" alpha="100" />
+		<ChangeableColorInfo id="W013L1E1" inputColor="-" hue="0" saturation="0" value="30" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W013L1E1D" inputColor="-" hue="0" saturation="0" value="15" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W013L1i" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W013L1iD" inputColor="1" hue="0" saturation="-68" value="-58" alpha="100" />
+		<ChangeableColorInfo id="W013L2i" inputColor="-" hue="0" saturation="0" value="80" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W013L2iD" inputColor="-" hue="0" saturation="0" value="30" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W013L3i" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="W013L3" inputColor="-" hue="0" saturation="0" value="0" alpha="50" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W014L1" inputColor="-" hue="0" saturation="0" value="60" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W014L1D" inputColor="-" hue="0" saturation="0" value="20" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W014Li" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="W014LiD" inputColor="1" hue="0" saturation="0" value="-70" alpha="100" />
+		<ChangeableColorInfo id="W014L1i" inputColor="-" hue="0" saturation="0" value="20" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W014L1iD" inputColor="-" hue="0" saturation="0" value="20" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W015L1" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="W015L1D" inputColor="1" hue="0" saturation="0" value="-80" alpha="100" />
+		<ChangeableColorInfo id="W015L2" inputColor="-" hue="0" saturation="0" value="20" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W015L2D" inputColor="-" hue="0" saturation="0" value="15" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W015L1i" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W015L1iD" inputColor="1" hue="0" saturation="-68" value="-58" alpha="100" />
+		<ChangeableColorInfo id="W015L2i" inputColor="-" hue="0" saturation="0" value="80" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W015L2iD" inputColor="-" hue="0" saturation="0" value="30" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W0112" inputColor="-" hue="0" saturation="0" value="30" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W0112P" inputColor="-" hue="0" saturation="0" value="40" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W0112D" inputColor="-" hue="0" saturation="0" value="20" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B061L41" inputColor="-" hue="0" saturation="0" value="10" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B061L41P" inputColor="-" hue="0" saturation="0" value="15" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B061L41D" inputColor="-" hue="0" saturation="0" value="6" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W062L1" inputColor="1" hue="0" saturation="0" value="0" alpha="20" />
+		<ChangeableColorInfo id="W062L1D" inputColor="1" hue="0" saturation="0" value="0" alpha="5" />
+		<ChangeableColorInfo id="W062L2" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="W062L2P" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="W062L2D" inputColor="1" hue="0" saturation="20" value="80" alpha="100" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="F032L3" inputColor="-" hue="0" saturation="0" value="15" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="F032L3P" inputColor="-" hue="0" saturation="0" value="20" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="F032L3D" inputColor="-" hue="0" saturation="0" value="10" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="F032L5" inputColor="-" hue="0" saturation="0" value="19" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="F032L5D" inputColor="-" hue="0" saturation="0" value="19" alpha="80" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="F032L6" inputColor="-" hue="0" saturation="0" value="0" alpha="20" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="F032L6D" inputColor="-" hue="0" saturation="0" value="0" alpha="20" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B0218" inputColor="1" hue="0" saturation="0" value="0" alpha="25" />
+		<ChangeableColorInfo id="F032L4" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="F032L4P" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="F032L4D" inputColor="-" hue="0" saturation="0" value="100" alpha="15" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="W157E1" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="B071" inputColor="-" hue="0" saturation="0" value="100" alpha="30" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B061L1" inputColor="-" hue="0" saturation="0" value="10" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B061L1P" inputColor="-" hue="0" saturation="0" value="20" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="B061L2" inputColor="1" hue="0" saturation="0" value="0" alpha="30" />
+		<ChangeableColorInfo id="B061L3" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="T020" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="T128" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T023" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T023P" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T023D" inputColor="-" hue="0" saturation="0" value="100" alpha="20" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T023L1" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T023L1P" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T023L1D" inputColor="-" hue="0" saturation="0" value="100" alpha="20" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T023L2" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T023L2P" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T023L2D" inputColor="-" hue="0" saturation="0" value="100" alpha="20" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T024" inputColor="-" hue="0" saturation="0" value="60" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T024P" inputColor="-" hue="0" saturation="0" value="60" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T024D" inputColor="-" hue="0" saturation="0" value="60" alpha="50" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T024L2" inputColor="-" hue="0" saturation="0" value="60" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T024L2P" inputColor="-" hue="0" saturation="0" value="60" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T024L2D" inputColor="-" hue="0" saturation="0" value="60" alpha="50" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T027L1" inputColor="1" hue="0" saturation="0" value="-27" alpha="100" />
+		<ChangeableColorInfo id="T025" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T025P" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T026" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T026P" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T028" inputColor="-" hue="0" saturation="0" value="70" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T028D" inputColor="-" hue="0" saturation="0" value="50" alpha="50" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T029" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T029D" inputColor="-" hue="0" saturation="0" value="50" alpha="50" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T030" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T030P" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T030D" inputColor="-" hue="0" saturation="0" value="100" alpha="20" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T051L1" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="T051L1P" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="T051L1D" inputColor="1" hue="0" saturation="0" value="0" alpha="35" />
+		<ChangeableColorInfo id="T1232E2" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T1232E2P" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T1232E2D" inputColor="-" hue="0" saturation="0" value="100" alpha="20" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T1232E1" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T1232E1P" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T1232E1D" inputColor="-" hue="0" saturation="0" value="100" alpha="20" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T1233" inputColor="-" hue="0" saturation="0" value="60" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T1233P" inputColor="-" hue="0" saturation="0" value="60" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T1233D" inputColor="-" hue="0" saturation="0" value="60" alpha="50" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T1234" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="T1234P" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T1234D" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T057L1" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T050" inputColor="1" hue="0" saturation="0" value="0" alpha="100" />
+		<ChangeableColorInfo id="T053" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T052" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T052P" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T052D" inputColor="-" hue="0" saturation="0" value="100" alpha="20" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T051L2" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T051L2P" inputColor="-" hue="0" saturation="0" value="100" alpha="100" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+		<ChangeableColorInfo id="T051L2D" inputColor="-" hue="0" saturation="0" value="100" alpha="20" fixedHue="true" fixedSaturation="true" fixedValue="true" />
+	</Theme>
+</ChangeableColorTable>

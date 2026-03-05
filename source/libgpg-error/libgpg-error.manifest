@@ -1,0 +1,10 @@
+<manifest>
+	<define>
+		<domain name="libgpg-error"/>
+	</define>
+	<assign>
+		<filesystem path="/lib/*" label="_" exec_label="none"/>
+		<filesystem path="/usr/share/license/libgpg-error" label="_" exec_label="none"/>
+		<filesystem path="/usr/share/locale/pl/LC_MESSAGES/*" label="_" exec_label="none"/>
+	</assign>
+</manifest>

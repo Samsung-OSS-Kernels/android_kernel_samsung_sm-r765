@@ -1,0 +1,27 @@
+This package was debianized by Lukasz Slachciak <l.slachciak@samsung.com> on
+Thu, 26 Jan 2010 15:45:33 +0100. Original source can be downloaded from
+http://ftp.gnome.org/pub/GNOME/sources/libsoup/.
+
+Copyright:
+    Copyright (C) 2007, 2008 Red Hat, Inc.
+    Copyright (C) 2001-2007 Novell, Inc.
+    Copyright (C) 1999-2003 Ximian, Inc.
+
+License:
+
+    This package is free software; you can redistribute it and/or
+    modify it under the terms of the GNU Lesser General Public
+    License as published by the Free Software Foundation; either
+    version 2 of the License.
+
+    This package is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+    Lesser General Public License for more details.
+
+    You should have received a copy of the GNU Lesser General Public
+    License along with this package; if not, write to the Free Software
+    Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA
+
+On Debian systems, the complete text of the GNU Lesser General
+Public License can be found in `/usr/share/common-licenses/LGPL'.

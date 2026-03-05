@@ -1,0 +1,75 @@
+escape_char     /
+comment_char    %
+
+% This is the locale definition file for Myanmar(Zawgyi) Burmese
+
+LC_IDENTIFICATION
+title      "Burmese language locale for Myanmar(Zawgyi)"
+source     ""
+address    ""
+contact    ""
+email      ""
+tel        ""
+fax        ""
+language   "Burmese"
+territory  "Myanmar(Zawgyi)"
+revision   "1.0"
+date       ""
+
+category "my_ZG:2006";LC_IDENTIFICATION
+category "my_ZG:2006";LC_COLLATE
+category "my_ZG:2006";LC_CTYPE
+category "my_ZG:2006";LC_MESSAGES
+category "my_ZG:2006";LC_MONETARY
+category "my_ZG:2006";LC_NUMERIC
+category "my_ZG:2006";LC_TIME
+category "my_ZG:2006";LC_PAPER
+category "my_ZG:2006";LC_MEASUREMENT
+category "my_ZG:2006";LC_TELEPHONE
+category "my_ZG:2006";LC_ADDRESS
+category "my_ZG:2006";LC_NAME
+END LC_IDENTIFICATION
+
+LC_CTYPE
+copy "my_MM"
+END LC_CTYPE
+
+LC_COLLATE
+copy "my_MM"
+END LC_COLLATE
+
+LC_MONETARY
+copy "my_MM"
+END LC_MONETARY
+
+LC_NUMERIC
+copy "my_MM"
+END LC_NUMERIC
+
+LC_TIME
+copy "my_MM"
+END LC_TIME
+
+LC_MESSAGES
+copy "my_MM"
+END LC_MESSAGES
+
+LC_MEASUREMENT
+copy "my_MM"
+END LC_MEASUREMENT
+
+LC_PAPER
+copy "my_MM"
+END LC_PAPER
+
+LC_TELEPHONE
+copy "my_MM"
+END LC_TELEPHONE
+
+LC_NAME
+copy "my_MM"
+END LC_NAME
+
+LC_ADDRESS
+copy "my_MM"
+END LC_ADDRESS

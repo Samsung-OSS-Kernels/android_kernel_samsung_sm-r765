@@ -1,0 +1,4 @@
+export MULTISENSE_SND_PLAYER="tizen_snd_player"
+export WEARABLE_TOUCH_ENHANCEMENT=true
+export CLICK_LIMIT_TIME=500
+export TOUCH_DISTANCE=150

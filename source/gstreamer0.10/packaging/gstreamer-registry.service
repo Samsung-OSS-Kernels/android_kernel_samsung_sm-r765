@@ -1,0 +1,14 @@
+[Unit]
+Description=GStreamer Registry
+ConditionPathExists=!/home/app/.gstreamer-0.10/registry.bin
+
+[Service]
+User=app
+Group=app
+SmackProcessLabel=gstreamer
+Type=oneshot
+Environment=GST_REGISTRY=/home/app/.gstreamer-0.10/registry.bin
+ExecStart=/usr/bin/gst-inspect-0.10
+
+[Install]
+WantedBy=multi-user.target

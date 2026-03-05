@@ -1,0 +1,255 @@
+msgid "IDS_BR_POP_CONNECT_Q"
+msgstr "เชื่อม​ต่อ?"
+
+msgid "IDS_BR_POP_DATA_ROAMING_IS_DISABLED_ENABLE_DATA_ROAMING_AND_TRY_AGAIN"
+msgstr "ปิดการโรมมิ่งข้อมูล เปิดใช้งานการโรมมิ่งข้อมูลแล้วลองอีกครั้ง"
+
+msgid "IDS_BR_SK_YES"
+msgstr "ใช่"
+
+msgid "IDS_BR_SK_NO"
+msgstr "ไม่"
+
+msgid "IDS_BR_POP_STARTING_DOWNLOAD_ING"
+msgstr "กำลัง​เริ่ม​ดาวน์​โหลด..."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_USE_YOUR_CAMERA"
+msgstr "%1$s (%2$s) กำลังขออนุญาต เพื่อใช้กล้องของคุณ"
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_STORE_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "%1$s (%2$s) กำลังขออนุญาตให้จัดเก็บข้อมูล ลงบนอุปกรณ์ของคุณ สำหรับใช้งานแบบออฟไลน์"
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_SHOW_NOTIFICATIONS"
+msgstr "%1$s (%2$s) กำลังขออนุญาตให้แสดง การแจ้งเตือน"
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_ACCESS_YOUR_LOCATION"
+msgstr "%1$s (%2$s) กำลังขออนุญาต เพื่อเข้าถึงตำแหน่งของคุณ"
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_ATTEMPTING_TO_STORE_A_LARGE_AMOUNT_OF_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "%1$s (%2$s) กำลังพยายามจัดเก็บข้อมูลจำนวนมาก ลงในอุปกรณ์ของคุณสำหรับใช้งานแบบออฟไลน์"
+
+msgid "IDS_BR_OPT_ALLOW"
+msgstr "อนุญาต"
+
+msgid "IDS_BR_BODY_SECURITY_CERTIFICATE_PROBLEM_MSG"
+msgstr "มี​ปัญหา​การ​รับรอง​ความ​ปลอดภัย​สำ​หรับ​ไซ​ต์​นี้"
+
+msgid "IDS_BR_BODY_REMEMBER_PREFERENCE"
+msgstr "จดจำค่าที่เตรียมไว้"
+
+msgid "IDS_BR_BODY_DESTINATIONS_AUTHENTICATION_REQUIRED"
+msgstr "ต้อง​การ​การ​รับรอง"
+
+msgid "IDS_BR_OPT_RELOAD"
+msgstr "โหลด​ใหม่"
+
+msgid "IDS_BR_OPT_DRAG_AND_DROP"
+msgstr "ลากและวาง"
+
+msgid "IDS_WEBVIEW_OPT_UNMUTE"
+msgstr "เปิดเสียง"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IN_NEW_WINDOW_ABB"
+msgstr "เปิด​ใน​หน้าต่าง​ใหม่"
+
+msgid "IDS_WEBVIEW_OPT_CUT_ABB"
+msgstr "ตัด"
+
+msgid "IDS_WEBVIEW_OPT_CLIPBOARD"
+msgstr "คลิ​ป​บอร์ด"
+
+msgid "IDS_WEBVIEW_OPT_COPY_IMAGE"
+msgstr "คัด​ลอก​ภาพ"
+
+msgid "IDS_WEBVIEW_OPT_SELECTION_MODE_ABB"
+msgstr "โหมด​ตัว​เลือก"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_WORD"
+msgstr "เลือก​คำ​ศัพท์"
+
+msgid "IDS_WEBVIEW_BODY_CHECK_WEB_PAGE_URL"
+msgstr "ตรวจ​สอบ URL ​เว็บ​เพ​จ"
+
+msgid "IDS_WEBVIEW_BODY_ERROR_PAGE"
+msgstr "เพ​จ​ผิด​พลาด"
+
+msgid "IDS_WEBVIEW_BODY_FAILED_TO_LOAD_FRAMES"
+msgstr "โหลด​เฟรม​ไม่​ได้"
+
+msgid "IDS_WEBVIEW_BODY_NETWORK_CONNECTION_NOT_ESTABLISHED_NORMALLY"
+msgstr "ไม่​สามารถ​เชื่อม​ต่อ​เครือ​ข่าย​ได้​ตาม​ปกติ"
+
+msgid "IDS_WEBVIEW_BODY_RELOAD_WEB_PAGE_LATER"
+msgstr "โหลด​เว็บ​เพ​จ​ใหม่​ภาย​หลัง"
+
+msgid "IDS_WEBVIEW_BODY_THE_MOST_LIKELY_CAUSE_IS_GIVEN_BELOW"
+msgstr "สาเหตุ​ใกล้​เคียง​มาก​ที่​สุด​แสดงอยู่​ด้าน​ล่าง"
+
+msgid "IDS_WEBVIEW_BODY_UNABLE_TO_RETRIEVE_WEB_PAGE_HWEB_PAGE_MIGHT_BE_TEMPORARILY_DOWN_OR_HAVE_MOVED_TO_NEW_URL"
+msgstr "ไม่​สา​มา​รถ​เรียก​เว็บ​เพ​จ​ได้ (​เว็บ​เพ​จ​อาจ​ขัด​ข้อง​ชั่ว​คราว​หรือ​ย้าย​ไป​ยัง URL ​ใหม่)"
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_NOT_AVAILABLE"
+msgstr "เว็บ​เพ​จ​ใช้​ไม่​ได้"
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_TEMPORARILY_NOT_AVAILABLE"
+msgstr "เว็บ​เพ​จ​ใช้​ไม่​ได้​ชั่ว​คราว"
+
+msgid "IDS_WEBVIEW_BODY_WHILE_RETRIEVING_WEB_PAGE_PS_FOLLOWING_ERROR_OCCURRED"
+msgstr "ใน​ขณะ​เรียก​เว็บ​เพ​จ​ %s ​เกิด​ข้อ​ผิด​พลาด​ต่อ​ไป​นี้"
+
+msgid "IDS_BR_BODY_SAVE_LINK"
+msgstr "บันทึก​ลิงค์"
+
+msgid "IDS_WEBVIEW_OPT_COPY_TO_CLIPBOARD"
+msgstr "คัด​ลอก​ไป​ยัง​คลิ​ป​บอร์ด"
+
+msgid "IDS_WEBVIEW_OPT_COPY_VIDEO_URL_ABB"
+msgstr "คัดลอก URL วิดีโอ"
+
+msgid "IDS_WEBVIEW_OPT_ENABLE_DISABLE_REPEAT_MEDIA_ABB"
+msgstr "เปิดใช้/ปิดใช้งานการซ้ำมีเดีย"
+
+msgid "IDS_WEBVIEW_OPT_FULL_VIEW_ABB"
+msgstr "มุมมองแบบเต็ม"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_VIDEO_IN_NEW_WINDOW_ABB"
+msgstr "เปิดวิดีโอในหน้าต่างใหม่"
+
+msgid "IDS_WEBVIEW_OPT_SHOW_HIDE_MEDIA_CONTROLS_ABB"
+msgstr "แสดง/ซ่อนการควบคุมมีเดีย"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_AN_EMAIL_ADDRESS"
+msgstr "ใส่ที่อยู่อีเมล"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_LIST_OF_EMAIL_ADDRESSES_SEPARATED_BY_COMMAS"
+msgstr "ใส่รายการที่อยู่อีเมล คั่นด้วยคอมม่า"
+
+msgid "IDS_WEBVIEW_BODY_YOU_CAN_SEARCH_THIS_INDEX_ENTER_KEYWORDS_C"
+msgstr "คุณสามารถค้นหาดัชนีนี้ได้ ใส่คำสำคัญ:"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_FILE"
+msgstr "อัพโหลดไฟล์"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_MULTIPLE_FILES"
+msgstr "อัพโหลดหลายไฟล์"
+
+msgid "IDS_WEBVIEW_OPT_COPY_AUDIO_URL_ABB"
+msgstr "คัดลอก URL เสียง"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IMAGE_IN_NEW_TAB_ABB"
+msgstr "เปิดรูปภาพในแท็บใหม่"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_LINK_IN_NEW_TAB_ABB"
+msgstr "เปิดลิงค์ในแท็บใหม่"
+
+msgid "IDS_WEBVIEW_OPT_PLAY_AUDIO_IN_NEW_TAB_ABB"
+msgstr "เล่นเสียงในแท็บใหม่"
+
+msgid "IDS_WEBVIEW_OPT_SAVE_IMAGE_ABB"
+msgstr "บันทึกรูปภาพ"
+
+msgid "IDS_WEBVIEW_OPT_SEARCH_THE_INTERNET_ABB"
+msgstr "ค้นหาอินเทอร์เน็ต"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_URL"
+msgstr "ใส่ URL"
+
+msgid "IDS_WEBVIEW_BODY_FIELD_CANNOT_BE_BLANK"
+msgstr "ฟิลด์จะเว้นว่างไม่ได้"
+
+msgid "IDS_WEBVIEW_BODY_INVALID_FORMAT_ENTERED"
+msgstr "รูปแบบที่ป้อนไม่ถูกต้อง"
+
+msgid "IDS_WEBVIEW_BODY_INVALID_VALUE_ENTERED"
+msgstr "ค่าที่ป้อนไม่ถูกต้อง"
+
+msgid "IDS_WEBVIEW_BODY_NO_FILES_HAVE_BEEN_SELECTED"
+msgstr "ไม่ได้เลือกไฟล์ใด"
+
+msgid "IDS_WEBVIEW_BODY_PLUG_IN_MISSING"
+msgstr "ไม่มีปลั๊กอิน"
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_AT_LEAST_PD"
+msgstr "ต้องมีค่าอย่างน้อย %d"
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_NO_HIGHER_THAN_PD"
+msgstr "ค่าต้องไม่เกิน %d"
+
+msgid "IDS_WEBVIEW_BUTTON_SUBMIT"
+msgstr "ส่ง"
+
+msgid "IDS_WEBVIEW_OPT_COPY_LINK_URL_ABB"
+msgstr "คัดลอก URL ลิงค์"
+
+msgid "IDS_WEBVIEW_OPT_PLAY"
+msgstr "เล่น"
+
+msgid "IDS_WEBVIEW_OPT_TRANSLATE_ABB"
+msgstr "แปล"
+
+msgid "IDS_BR_SK_OK"
+msgstr "ตกลง"
+
+msgid "IDS_BR_SK_CANCEL"
+msgstr "ยกเลิก"
+
+msgid "IDS_BR_BODY_PASSWORD"
+msgstr "รหัสผ่าน"
+
+msgid "IDS_BR_BODY_LOGIN"
+msgstr "Login"
+
+msgid "IDS_BR_BODY_LOADING_ING"
+msgstr "กำลังประมวลผล..."
+
+msgid "IDS_BR_BODY_AUTHUSERNAME"
+msgstr "ชื่อ​ผู้​ใช้"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ABB"
+msgstr "เลือก"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ALL_ABB"
+msgstr "เลือก​หมด"
+
+msgid "IDS_WEBVIEW_OPT_COPY"
+msgstr "คัด​ลอก"
+
+msgid "IDS_WEBVIEW_OPT_PASTE"
+msgstr "วาง"
+
+msgid "IDS_WEBVIEW_BUTTON_DONE"
+msgstr "เรียบร้อย"
+
+msgid "IDS_WEBVIEW_BODY_COPIED_TO_CLIPBOARD"
+msgstr "คัด​ลอก​ลง​คลิ​ป​บอร์ด"
+
+msgid "IDS_WEBVIEW_BODY_DETAILS"
+msgstr "ข้อมูล"
+
+msgid "IDS_WEBVIEW_BUTTON_RESET"
+msgstr "รีเซ็ท"
+
+msgid "IDS_WEBVIEW_OPT_MUTE"
+msgstr "ปิดเสียง"
+
+msgid "IDS_WEBVIEW_OPT_PAUSE"
+msgstr "พัก"
+
+msgid "IDS_BR_POP_ERRORRETRY"
+msgstr "ผิด​พลาด\n​ลอง​อีก​ครั้ง"
+
+msgid "IDS_BR_POP_WI_FI_CONNECTION_REQUIRED_CONNECT_TO_WI_FI_NETWORK_AND_TRY_AGAIN"
+msgstr "จำเป็นต้องเชื่อมต่อ Wi-Fi เชื่อมต่อกับเครือข่าย Wi-Fi และลองอีกครั้ง"
+
+msgid "IDS_WEBVIEW_HEADER_SET_DATE"
+msgstr "ตั้งวันที่"
+
+msgid "IDS_WEBVIEW_BUTTON_SET_ABB2"
+msgstr "ตั้งค่า"
+
+msgid "IDS_WEBVIEW_HEADER_SET_TIME"
+msgstr "ตั้งเวลา"
+
+msgid "IDS_BR_OPT_SAVEWEBPAGE"
+msgstr "เว็บ​เพ​จ"
+

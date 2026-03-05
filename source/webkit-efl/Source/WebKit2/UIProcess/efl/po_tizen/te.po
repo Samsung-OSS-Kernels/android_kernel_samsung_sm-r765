@@ -1,0 +1,255 @@
+msgid "IDS_BR_POP_CONNECT_Q"
+msgstr "కనెక్ట్ చేయాలా?"
+
+msgid "IDS_BR_POP_DATA_ROAMING_IS_DISABLED_ENABLE_DATA_ROAMING_AND_TRY_AGAIN"
+msgstr "డేటా రోమింగ్ నిలిపివేయబడింది. డేటా రోమింగ్‌ను ప్రారంభించి, మళ్లీ ప్రయత్నించండి."
+
+msgid "IDS_BR_SK_YES"
+msgstr "అవును"
+
+msgid "IDS_BR_SK_NO"
+msgstr "కాదు"
+
+msgid "IDS_BR_POP_STARTING_DOWNLOAD_ING"
+msgstr "డౌన్లోడ్ ప్రారంభమవుతోంది..."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_USE_YOUR_CAMERA"
+msgstr "%1$s (%2$s) మీ కెమెరాని ఉపయోగించడానికి అనుమతిని అభ్యర్థిస్తోంది."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_STORE_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "%1$s (%2$s) మీ పరికరంలో ఆఫ్‌లైన్ ఉపయోగం కోసం డేటాని నిల్వ చేయడానికి అనుమతిని అభ్యర్థిస్తోంది."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_SHOW_NOTIFICATIONS"
+msgstr "%1$s (%2$s) నోటిఫికేషన్‌లను చూపడానికి అనుమతిని అభ్యర్థిస్తోంది."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_REQUESTING_PERMISSION_TO_ACCESS_YOUR_LOCATION"
+msgstr "%1$s (%2$s) మీ స్థానాన్ని యాక్సెస్ చేయడానికి అనుమతిని అభ్యర్థిస్తోంది."
+
+msgid "IDS_BR_POP_P1SS_HP2SS_IS_ATTEMPTING_TO_STORE_A_LARGE_AMOUNT_OF_DATA_ON_YOUR_DEVICE_FOR_OFFLINE_USE"
+msgstr "%1$s (%2$s) మీ పరికరంలో ఆఫ్‌లైన్ ఉపయోగం కోసం అధిక మొత్తంలో డేటాని నిల్వ చేయడానికి ప్రయత్నిస్తోంది."
+
+msgid "IDS_BR_OPT_ALLOW"
+msgstr "అనుమతించు"
+
+msgid "IDS_BR_BODY_SECURITY_CERTIFICATE_PROBLEM_MSG"
+msgstr "ఈ సైట్ కు సెక్యూరిటీ సర్టిఫికెట్లనుండి సమస్యలు ఉన్నాయి."
+
+msgid "IDS_BR_BODY_REMEMBER_PREFERENCE"
+msgstr "ప్రాధాన్యతను గుర్తుపెట్టుకోండి."
+
+msgid "IDS_BR_BODY_DESTINATIONS_AUTHENTICATION_REQUIRED"
+msgstr "ప్రమాణీకరణ అవసరం."
+
+msgid "IDS_BR_OPT_RELOAD"
+msgstr "రీలోడ్"
+
+msgid "IDS_BR_OPT_DRAG_AND_DROP"
+msgstr "డ్రాగ్ చేసి, డ్రాప్ చేయండి"
+
+msgid "IDS_WEBVIEW_OPT_UNMUTE"
+msgstr "అన్‌మ్యూట్ చేయి"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IN_NEW_WINDOW_ABB"
+msgstr "కొత్త విండో లో తెరవండి"
+
+msgid "IDS_WEBVIEW_OPT_CUT_ABB"
+msgstr "కట్"
+
+msgid "IDS_WEBVIEW_OPT_CLIPBOARD"
+msgstr "క్లిప్‌బోర్డ్"
+
+msgid "IDS_WEBVIEW_OPT_COPY_IMAGE"
+msgstr "చిత్రం కాపీ చేయి"
+
+msgid "IDS_WEBVIEW_OPT_SELECTION_MODE_ABB"
+msgstr "డౌన్‌లోడ్‌ మోడ్"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_WORD"
+msgstr "పదంను ఎంచుకోండి"
+
+msgid "IDS_WEBVIEW_BODY_CHECK_WEB_PAGE_URL"
+msgstr "వెబ్ పేజీ URLను తనిఖీ చెయ్యి"
+
+msgid "IDS_WEBVIEW_BODY_ERROR_PAGE"
+msgstr "పేజీ లోపం"
+
+msgid "IDS_WEBVIEW_BODY_FAILED_TO_LOAD_FRAMES"
+msgstr "ఫ్రేములను లోడ్ చేయడం విఫలమైంది."
+
+msgid "IDS_WEBVIEW_BODY_NETWORK_CONNECTION_NOT_ESTABLISHED_NORMALLY"
+msgstr "నెట్‌వర్క్ కనెక్షన్ సాధారణంగా ఆవిష్కరించబడదు."
+
+msgid "IDS_WEBVIEW_BODY_RELOAD_WEB_PAGE_LATER"
+msgstr "తర్వాతా వెబ్ పేజీని రీలోడ్ చెయ్యి"
+
+msgid "IDS_WEBVIEW_BODY_THE_MOST_LIKELY_CAUSE_IS_GIVEN_BELOW"
+msgstr "అధికంగా వచ్చే కారణం కిందన ఇవ్వబడింది."
+
+msgid "IDS_WEBVIEW_BODY_UNABLE_TO_RETRIEVE_WEB_PAGE_HWEB_PAGE_MIGHT_BE_TEMPORARILY_DOWN_OR_HAVE_MOVED_TO_NEW_URL"
+msgstr "వెబ్ పేజీని తిరిగిపొందడం సాధ్యం కాదు. (వెబ్ పేజీ తాత్కాలికంగా పోవచ్చు లేదా కొత్త URLకు కదలించబడుతాయి)"
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_NOT_AVAILABLE"
+msgstr "వెబ్ పేజీ అందుబాటులో లేదు."
+
+msgid "IDS_WEBVIEW_BODY_WEB_PAGE_TEMPORARILY_NOT_AVAILABLE"
+msgstr "వెబ్ పేజీ తాత్కాలికంగా అందుబాటులో లేదు."
+
+msgid "IDS_WEBVIEW_BODY_WHILE_RETRIEVING_WEB_PAGE_PS_FOLLOWING_ERROR_OCCURRED"
+msgstr "వెబ్ పేజీ %sని తిరిగిపొందే సమయంలో, ముందున్నా లోపం ఏర్పడింది."
+
+msgid "IDS_BR_BODY_SAVE_LINK"
+msgstr "లింక్ ను సేవ్ చేయి"
+
+msgid "IDS_WEBVIEW_OPT_COPY_TO_CLIPBOARD"
+msgstr "క్లిప్ బోర్డ్ కు కాపీ అయింది"
+
+msgid "IDS_WEBVIEW_OPT_COPY_VIDEO_URL_ABB"
+msgstr "వీడియో URLని కాపీ చేయి"
+
+msgid "IDS_WEBVIEW_OPT_ENABLE_DISABLE_REPEAT_MEDIA_ABB"
+msgstr "పునరావృత మీడియాని ఎనేబుల్/డిసేబుల్ చేయి"
+
+msgid "IDS_WEBVIEW_OPT_FULL_VIEW_ABB"
+msgstr "పూర్తి వీక్షణ"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_VIDEO_IN_NEW_WINDOW_ABB"
+msgstr "కొత్త విండోలో వీడియోని తెరవండి"
+
+msgid "IDS_WEBVIEW_OPT_SHOW_HIDE_MEDIA_CONTROLS_ABB"
+msgstr "మీడియా కంట్రోల్‌లను చూపు/దాచు"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_AN_EMAIL_ADDRESS"
+msgstr "ఇమెయిల్ చిరునామాని నమోదు చేయండి."
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_LIST_OF_EMAIL_ADDRESSES_SEPARATED_BY_COMMAS"
+msgstr "కామాల ద్వారా వేరు చేసిన ఇమెయిల్ చిరునామాల జాబితాను నమోదు చేయండి."
+
+msgid "IDS_WEBVIEW_BODY_YOU_CAN_SEARCH_THIS_INDEX_ENTER_KEYWORDS_C"
+msgstr "మీరు ఈ సూచీని శోధించవచ్చు. కీలకపదాలను నమోదు చేయండి:"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_FILE"
+msgstr "ఫైల్‌ని అప్‌లోడ్ చేయి"
+
+msgid "IDS_WEBVIEW_BUTTON_UPLOAD_MULTIPLE_FILES"
+msgstr "బహుళ ఫైల్‌లను అప్‌లోడ్ చేయి"
+
+msgid "IDS_WEBVIEW_OPT_COPY_AUDIO_URL_ABB"
+msgstr "ఆడియో URLని కాపీ చేయి"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_IMAGE_IN_NEW_TAB_ABB"
+msgstr "చిత్రాన్ని కొత్త ట్యాబ‌్‌ లో తెరవండి"
+
+msgid "IDS_WEBVIEW_OPT_OPEN_LINK_IN_NEW_TAB_ABB"
+msgstr "చిత్రాన్ని కొత్త ట్యాబ‌్‌లో తెరవండి"
+
+msgid "IDS_WEBVIEW_OPT_PLAY_AUDIO_IN_NEW_TAB_ABB"
+msgstr "కొత్త ట్యాబ్‌ లో ఆడియోని ప్లే చేయి"
+
+msgid "IDS_WEBVIEW_OPT_SAVE_IMAGE_ABB"
+msgstr "చిత్రాన్ని సేవ్ చేయి"
+
+msgid "IDS_WEBVIEW_OPT_SEARCH_THE_INTERNET_ABB"
+msgstr "ఇంటర్నెట్‌ లో శోధించండి"
+
+msgid "IDS_WEBVIEW_BODY_ENTER_A_URL"
+msgstr "URLని నమోదు చేయండి."
+
+msgid "IDS_WEBVIEW_BODY_FIELD_CANNOT_BE_BLANK"
+msgstr "ఫీల్డ్ ఖాళీ ఉండరాదు."
+
+msgid "IDS_WEBVIEW_BODY_INVALID_FORMAT_ENTERED"
+msgstr "చెల్లని ఫార్మాట్ నమోదు చేయబడింది."
+
+msgid "IDS_WEBVIEW_BODY_INVALID_VALUE_ENTERED"
+msgstr "చెల్లని విలువ నమోదు చేయబడింది."
+
+msgid "IDS_WEBVIEW_BODY_NO_FILES_HAVE_BEEN_SELECTED"
+msgstr "ఫైల్‌లు ఎంచుకోబడలేదు."
+
+msgid "IDS_WEBVIEW_BODY_PLUG_IN_MISSING"
+msgstr "ప్లగ్-ఇన్ లేదు"
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_AT_LEAST_PD"
+msgstr "విలువ తప్పనిసరిగా కనీసం %d ఉండాలి."
+
+msgid "IDS_WEBVIEW_BODY_VALUE_MUST_BE_NO_HIGHER_THAN_PD"
+msgstr "విలువ తప్పనిసరిగా %d కంటే ఎక్కువ ఉండకూడదు."
+
+msgid "IDS_WEBVIEW_BUTTON_SUBMIT"
+msgstr "సబ్‌మిట్"
+
+msgid "IDS_WEBVIEW_OPT_COPY_LINK_URL_ABB"
+msgstr "లింక్ URLని కాపీ చేయి"
+
+msgid "IDS_WEBVIEW_OPT_PLAY"
+msgstr "ప్లే చేయి"
+
+msgid "IDS_WEBVIEW_OPT_TRANSLATE_ABB"
+msgstr "అనువదించు"
+
+msgid "IDS_BR_SK_OK"
+msgstr "సరే"
+
+msgid "IDS_BR_SK_CANCEL"
+msgstr "రద్దు"
+
+msgid "IDS_BR_BODY_PASSWORD"
+msgstr "పాస్వర్డ్"
+
+msgid "IDS_BR_BODY_LOGIN"
+msgstr "లాగిన్"
+
+msgid "IDS_BR_BODY_LOADING_ING"
+msgstr "లోడ్ అవుతోంది..."
+
+msgid "IDS_BR_BODY_AUTHUSERNAME"
+msgstr "యూజర్ పేరు"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ABB"
+msgstr "ఎంచుకోండి"
+
+msgid "IDS_WEBVIEW_OPT_SELECT_ALL_ABB"
+msgstr "అన్ని ఎంచుకోండి"
+
+msgid "IDS_WEBVIEW_OPT_COPY"
+msgstr "కాపీ"
+
+msgid "IDS_WEBVIEW_OPT_PASTE"
+msgstr "అతికించు"
+
+msgid "IDS_WEBVIEW_BUTTON_DONE"
+msgstr "పూర్తి"
+
+msgid "IDS_WEBVIEW_BODY_COPIED_TO_CLIPBOARD"
+msgstr "క్లిప్ బోర్డుకు కాపీ అయింది."
+
+msgid "IDS_WEBVIEW_BODY_DETAILS"
+msgstr "వివరాలు"
+
+msgid "IDS_WEBVIEW_BUTTON_RESET"
+msgstr "రీసెట్"
+
+msgid "IDS_WEBVIEW_OPT_MUTE"
+msgstr "మ్యూట్"
+
+msgid "IDS_WEBVIEW_OPT_PAUSE"
+msgstr "పాజ్ చేయి"
+
+msgid "IDS_BR_POP_ERRORRETRY"
+msgstr "విఫలమైంది. మళ్లీ ప్రయత్నించాలా?"
+
+msgid "IDS_BR_POP_WI_FI_CONNECTION_REQUIRED_CONNECT_TO_WI_FI_NETWORK_AND_TRY_AGAIN"
+msgstr "Wi-Fi అనుసంధానం అవసరం. Wi-Fi నెట్‌వర్క్‌కు అనుసంధానించి, మళ్లీ ప్రయత్నించండి."
+
+msgid "IDS_WEBVIEW_HEADER_SET_DATE"
+msgstr "తేదీని సెట్ చేయి"
+
+msgid "IDS_WEBVIEW_BUTTON_SET_ABB2"
+msgstr "సెట్ చేయి"
+
+msgid "IDS_WEBVIEW_HEADER_SET_TIME"
+msgstr "సమయాన్ని సెట్ చేయి"
+
+msgid "IDS_BR_OPT_SAVEWEBPAGE"
+msgstr "వెబ్ పేజీ"
+
